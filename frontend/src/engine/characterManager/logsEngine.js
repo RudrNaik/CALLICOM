@@ -408,7 +408,10 @@ export function applyMissionLogRemove(character, logs, index, equipmentData, gea
     emergencyDice: receipt.emergencyDiceBefore ?? character.emergencyDice ?? 0,
     emergencyDiceXPSpent:
       receipt.emergencyDiceXPSpentBefore ?? character.emergencyDiceXPSpent ?? 0,
-    equipment: sanitizeEquipmentOwnership(rebuildEquipmentFromLogs(nextLogs), nextLogs),
+    equipment: sanitizeEquipmentOwnership(
+      rebuildEquipmentFromLogs(nextLogs, character.equipment),
+      nextLogs,
+    ),
   };
 }
 

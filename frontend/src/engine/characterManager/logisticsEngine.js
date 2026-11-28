@@ -295,12 +295,28 @@ function applyPurchaseToEquipment(equipment, purchase) {
  * latest mission) always leaves equipment consistent: a slot just reverts to
  * whichever remaining purchase for it is now the most recent, or empty if
  * none are left.
+ *
+ * Fields that purchases never touch (e.g. `miscGear`, the free-text
+ * inventory) can't be derived from logs, so pass `currentEquipment` to carry
+ * them over: only the purchase-derived fields (PURCHASE_DERIVED_EQUIPMENT_KEYS)
+ * are reset and replayed; everything else is preserved as-is.
  */
-export function rebuildEquipmentFromLogs(logs) {
+const PURCHASE_DERIVED_EQUIPMENT_KEYS = [
+  "primaryWeapon",
+  "secondaryWeapon",
+  "gadget",
+  "grenades",
+  "gearSlots",
+];
+
+export function rebuildEquipmentFromLogs(logs, currentEquipment) {
+  const preserved = { ...(currentEquipment ?? {}) };
+  PURCHASE_DERIVED_EQUIPMENT_KEYS.forEach((key) => delete preserved[key]);
+
   return (logs ?? []).reduce((equipment, mission) => {
     const purchases = mission?.receipt?.purchases ?? [];
     return purchases.reduce(applyPurchaseToEquipment, equipment);
-  }, {});
+  }, preserved);
 }
 
 /**
@@ -416,7 +432,10 @@ export function sellPurchase(character, logs, missionIndex, purchaseIndex, equip
 
   return {
     logs: nextLogs,
-    equipment: sanitizeEquipmentOwnership(rebuildEquipmentFromLogs(nextLogs), nextLogs),
+    equipment: sanitizeEquipmentOwnership(
+      rebuildEquipmentFromLogs(nextLogs, character?.equipment),
+      nextLogs,
+    ),
   };
 }
 
