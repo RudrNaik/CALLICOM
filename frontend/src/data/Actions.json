@@ -5,23 +5,39 @@
     "color": "bg-neutral-800/80",
     "type": "Full",
     "icon": "/FullAction.png",
-    "description": "[Offensive] [Shoot]\nFire away.\n\nShoot your selected weapon, reducing rounds from the magazine and your total ammo count.\n\nShooting is an opposed action test between an attacker's respective weapon skill + bonuses, and the defender's armor class + bonuses.\n\nAbides by ranged combat rules. A character can aim at a specific vehicle or body part (e.g. torso, arm or leg, APS, or wheels). \n-Aiming at a torso-sized target removes one die from the skill test.\n-Aiming at a limb sized target removes two dice from the skill test.\n-Aiming at a head sized target removes three dice from the skill test.\n\nFor torso and limb shots, the target’s wound thresholds are halved (rounded up). Limb shots specifically cause Wound Overflow and not instant death. For headshots, the instant death threshold is also halved- as well as negating the use of E-dice to escape instant death.\n\nYou can aim at inanimate objects against a threshold of 2.You can peek 1 hex in any direction to get line of sight on a target."
+    "description": "[Offensive][Shoot]\nFire away.\n\nShoot your selected weapon, reducing rounds from the magazine and your total ammo count.\n\nShooting is an opposed action test between an attacker's respective weapon skill + bonuses, and the defender's armor class + bonuses.\n\nAbides by ranged combat rules. You can peek 1 hex in any direction to get line of sight on a target."
   },
   {
-    "name": "Rally",
+    "name": "Throw",
     "category": "standard",
-    "type": "Full",
     "color": "bg-neutral-800/80",
+    "type": "Full",
     "icon": "/FullAction.png",
-    "description": "[Support] [Leadership]\nRally your team and other allies.\n\nOnce per turn a team member can rally, using a leadership test to bolster the morale of friendlies. The bonus thresholds are:\n\n<= 1 : no bonuses\n2-4 : +1 bonus to all friendly actions for the next turn.\n5: +1 dice bonus to all friendly actions the next turn.\n6+: +1 dice bonus and +1 bonus  all friendly actions for the next turn.\n\nEach team member can rally once per encounter. Effect lasts one turn once used.\n\nHowever, you can also use rally on a specific friendly target, giving them a callout or command that applies the same effect to them. This can be done multiple times in an encounter and follows the same curve.\n\nOnly comes into effect if roleplayed out."
+    "description": "[Offensive][Throw]\nThrow something hard.\n\nThrow a grenade or a throwable object/gadget at an enemy, reduces gadget/grenade count if throwing a grenade or gadget.\n\nThrowing at an individual is usually an opposed action test between an attacker's throw skill and a defender's acrobatics skill, or any other skill depending on the specific grenade or item thrown. Upon success, the defender is able to get out of the way, but is forced out of cover for the rest of the turn. If they have an MOS less than 2 with their result, they are knocked Prone"
   },
   {
     "name": "Close Combat",
     "category": "standard",
-    "type": "Full",
     "color": "bg-neutral-800/80",
+    "type": "Full",
     "icon": "/FullAction.png",
-    "description": "[Offensive] [CQC]\nGet up close and personal.\n\nAttackers get 2 CQC actions per turn including attacking normally. If the attacker lands both hits in their turn, they get a third action for free. This attack can be either undodgeable or unblockable.\n\nAttackers can also make a heavy attack via applying a -[x] dice to their roll in exchange for adding [x] to their damage if landed.\n\nAll attacks with hands are CQC, all attacks utilizing an object as a weapon are Melee.\n\nCQC attacks inflict Temporary Wounds that can be removed using Recover, and are removed upon exiting combat."
+    "description": "[Offensive] [CQC]\nGet up close and personal.\n\nAttackers get 2 CQC actions per turn including attacking normally. If the attacker lands both hits in their turn, they get a third action for free. This attack can be either undodgeable or unblockable.\n\n\nAttackers can also make a heavy attack via applying a -[x] dice to their roll in exchange for adding [x] to their damage if landed.\n\nAll attacks with hands are CQC, all attacks utilizing an object as a weapon are Melee.\n\nCQC attacks inflict Temporary Wounds that can be removed using Recover, and are removed upon exiting combat.\n"
+  },
+  {
+    "name": "Ready",
+    "category": "standard",
+    "color": "bg-neutral-800/80",
+    "type": "Full",
+    "icon": "/FullAction.png",
+    "description": "[Support]\nReady yourself for a trigger.\n\nWhen readying you can hold an action until a specified event occurs. Such as a door opening, an enemy becoming visible or stepping into place, etc. Once declared with a trigger, or the specified event, the character will remain readied until the trigger happens or they leave the readied state.\n\nWhen readied, you will enact the action even out of your own turn."
+  },
+  {
+    "name": "Overawe",
+    "category": "standard",
+    "color": "bg-neutral-800/80",
+    "type": "Full",
+    "icon": "/FullAction.png",
+    "description": "[Offensive] [Intimidate]\nMake a show of force.\n\nWhen trying to overawe- the character makes an Intimidate test. Each hostile within Close range and line of sight makes a Spirit test with that result as the threshold. On a failure, they take their MOF as a malus to their next offensive test. This can only be used once per encounter before it becomes dull."
   },
   {
     "name": "Disengage",
@@ -29,39 +45,15 @@
     "color": "bg-neutral-800/80",
     "type": "Full",
     "icon": "/FullAction.png",
-    "description": "[Defensive]\nDisengage from a fight and slip away.\n\nWhen disengaging, do an opposed test against an enemy's alertness using your stealth skill. Upon success, you are disengaged. Enemies will search your last known position, and in combat it makes enemies unaware of you, but any offensive action will re-engage you.\n\nWhen moving while disengaged, you will roll stealth tests against an enemy's alertness to remain disengaged and disguise tests if remaining still. Upon firing on an enemy or failing a test, you re-engage with them.\n\nYou can also search for disengaged enemies using Eyes Up, and prompt a notice test against a defender’s Disguise test."
+    "description": "[Defensive]\nDisengage from a fight and slip away.\n\nWhen disengaging, do an opposed test against any enemies within line of sight using your stealth skill. Upon success, you are disengaged. Enemies will search your last known position, and in combat it makes enemies unaware of you, but any offensive action will re-engage you.\n\nWhen moving while disengaged, you will roll stealth tests against the alertness of enemies within close range and line of sight, on the path you are moving to remain disengaged or disguise tests if remaining still. Upon firing on an enemy or failing a test, you re-engage with them.\n\nYou can also search for disengaged enemies using Eyes Up, and prompt a notice test against a defender’s Disguise test."
   },
   {
-    "name": "Ready",
+    "name": "Rally",
     "category": "standard",
+    "color": "bg-neutral-800/80",
     "type": "Full",
-    "color": "bg-neutral-800/80",
     "icon": "/FullAction.png",
-    "description": "[Support]\nReady yourself for a trigger.\n\nWhen readying you can hold an action until a specified event occurs. Such as a door opening, an enemy becoming visible or stepping into place, etc. Once declared with a trigger, or the specified event, the character will remain readied until the trigger happens or they leave the readied state.\n\nWhen readied, you will enact the action even out of your own turn."
-  },
-  {
-    "name": "Intimidate",
-    "category": "standard",
-    "type": "Full",
-    "color": "bg-neutral-800/80",
-    "icon": "/FullAction.png",
-    "description": "[Offensive]\nIntimidate your foes or others for compliance.\n\nWhen Intimidating, you roll your intimidation against an enemy's spirit. If you win the opposed roll, you apply your margin of success as a debuff to their actions against for a turn. If you lose, you get the enemy's ire, and they will focus on you.\n\nOnly comes into effect if roleplayed out."
-  },
-  {
-    "name": "Throw",
-    "category": "standard",
-    "type": "Full",
-    "color": "bg-neutral-800/80",
-    "icon": "/FullAction.png",
-    "description": "[Offensive] [Throw]\nThrow something hard.\n\nThrow a grenade or a throwable object/gadget at an enemy, reduces gadget/grenade count if throwing a grenade or gadget.\n\nThrowing at an individual is usually an opposed action test between an attacker's throw skill and a defender's acrobatics skill, or any other skill depending on the specific grenade or item thrown. Upon success, the defender is able to get out of the way, but is forced out of cover for the rest of the turn. If they have an MOS less than 2 with their result, they are knocked Prone"
-  },
-  {
-    "name": "Triple Time",
-    "category": "standard",
-    "type": "Movement",
-    "color": "bg-neutral-800/80",
-    "icon": "/MovementAction2.png",
-    "description": "[Movement]\nConsume your standard action for another instance of movement (2 range bands), allowing you to move in a deadprint towards a destination.\n\nCan only do bonus actions once you arrive at your destination- and with a -2 malus to all actions done during movement."
+    "description": "[Support] [Leadership]\nRally your team and other allies.\n\nOnce per encounter a team member can rally the whole team, using a leadership test to bolster the morale of friendlies. The bonus thresholds depending on the result of the leadership test are:\n\n<= 1 : no bonuses\n2-4 : +1 bonus to all friendly actions for the next turn.\n5: +1 dice bonus to all friendly actions the next turn.\n6+: +1 dice bonus and +1 bonus  all friendly actions for the next turn.\n\nOnly comes into effect if roleplayed out."
   },
   {
     "name": "Eyes Up",
@@ -74,26 +66,34 @@
   {
     "name": "Brace",
     "category": "bonus",
-    "type": "Half",
     "color": "bg-neutral-800/80",
+    "type": "Half",
     "icon": "/MovementAction2.png",
     "description": "[Defensive] [Stance]\nBrace yourself against cover.\n\nWhen bracing, you get an extra +1 bonus to your armor rolls, however, it reduces your ability to move by one range band the next time you move. Negated by high penetration rifles and a ping.\n\nCan be used out of turn as a reaction, and applies the maluses immediately on your next turn."
   },
   {
     "name": "Mount",
     "category": "bonus",
-    "type": "Half",
     "color": "bg-neutral-800/80",
+    "type": "Half",
     "icon": "/MovementAction2.png",
     "description": "[Offensive] [Stance]\nMount your rifle against cover\n\nWhen mounted onto cover, you get an extra +1 to your weapon rolls. However, mounting restricts your movement by 1 range band until the turn after you unmount or leave cover."
   },
   {
-    "name": "Prone",
+    "name": "Intimidate",
     "category": "bonus",
-    "type": "Movement",
     "color": "bg-neutral-800/80",
-    "icon": "/MovementAction2.png",
-    "description": "[Defensive] [Stance]\nGet supine/on your belly or mount your rifle on some cover.\n\nWhile prone you gain the bonuses of being Mounted as well as a +1 bonus to stealth rolls if moving, or a +1 bonus to disguise if still. When prone, the distance you can cover is reduced by one range band\n\nYou make little noise while prone, and can easily sneak under vehicles and into vents if need be.\n\nHowever, you also suffer a -3 to all [CQC] and [Melee] rolls, and a -2 to all movement related rolls [Acrobatics]."
+    "type": "Half",
+    "icon": "/HalfAction.png",
+    "description": "[Offensive] [Intimidate]\nIntimidate your foes or others for compliance.\n\nThe character makes an Intimidate test opposed by the target's Spirit. If the target fails, their MOF is applied as a malus to their next offensive test.\nWhen used repeatedly against the same character in an encounter, the Intimidate test takes a compounding -1 malus."
+  },
+  {
+    "name": "Coordinate",
+    "category": "bonus",
+    "color": "bg-neutral-800/80",
+    "type": "Half",
+    "icon": "/HalfAction.png",
+    "description": "[Support] [Leadership]\nPlan with your battle buddy.\n\nThe character makes a leadership test and either gives direction or a command to someone else. The bonus thresholds depending on the result of the leadership test are:\n\n<= 1 : no bonuses\n2-4 : +1 bonus to all friendly actions for the next turn.\n5: +1 dice bonus to all friendly actions the next turn.\n6+: +1 dice bonus and +1 bonus  all friendly actions for the next turn.\n\nOnly comes into effect if roleplayed out."
   },
   {
     "name": "Deploy",
@@ -106,26 +106,18 @@
   {
     "name": "Reload",
     "category": "bonus",
-    "type": "Full",
     "color": "bg-neutral-800/80",
+    "type": "Full",
     "icon": "/HalfAction.png",
     "description": "[Support]\nReload your selected weapon, restoring your round count to full.\n\nWhen reloading with ammunition in the mag, it will apply a -1 malus to your shot.\n\nReloading from empty applies a -1 to all actions that turn."
   },
   {
-    "name": "Double Time",
+    "name": "Patch Up/Repair",
     "category": "bonus",
-    "type": "Half",
     "color": "bg-neutral-800/80",
-    "icon": "/HalfAction.png",
-    "description": "[Offensive] [Movement]\nGo the extra mile.\n\nAllows you consume your bonus action to move an extra range band (up to long range) in a pinch at the cost of a compounding -1 malus to all rolls taken during or after moving."
-  },
-  {
-    "name": "Patch up/Repair",
-    "category": "bonus",
     "type": "Half",
-    "color": "bg-neutral-800/80",
     "icon": "/HalfAction.png",
-    "description": "[Support] [Medical] [Tinker] [Repair Tool]\nPatch yourself or someone else up. Or repair vehicles, equipment, and drones\n\nPatching yourself or someone else up requires having 1 FAK for flesh wounds, and 2 FAKs or an AFAK for deep wounds. When consumed, these items are removed from your inventory.\n\nYou remove 1+ [Medical skill result] divided by 2, rounded down worth of wounds when consumed.\n\nWhen repairing, roll with tinker to determine the amount of wounds of damage repaired. Remove 1+ [Medical skill result] divided by 2, rounded down worth of critical damage when consumed. Prioritizes Critical Damage first, and then fixes equivalent minor damage. Vehicle crews 'relax' when their vehicles are being repaired. Abides by the same rules as healing wounds.\n\nFor drones or specific parts that use HP, multiply the result by 3 for how much HP is repaired."
+    "description": "[Support] [Medical] [Tinker][Repair Tool]\nPatch yourself or someone else up. Or repair vehicles, equipment, and drones\n\nPatching yourself or someone else up requires having 1 FAK for flesh wounds, and 2 FAKs or an AFAK for deep wounds. When consumed, these items are removed from your inventory.\n\nYou remove 1+ [Medical skill result] divided by 2, rounded down worth of wounds when consumed.\n\nWhen repairing, roll with tinker to determine the amount of wounds of damage repaired. Remove 1+ [Medical skill result] divided by 2, rounded down worth of critical damage when consumed. Prioritizes Critical Damage first, and then fixes equivalent minor damage. Vehicle crews 'relax' when their vehicles are being repaired. Abides by the same rules as healing wounds.\n\nFor drones or specific parts that use HP, multiply the result by 3 for how much HP is repaired.\n"
   },
   {
     "name": "Steadying",
@@ -232,27 +224,35 @@
     "description": "[Movement]\nMove within one range band (Close Range).\n\nWhile moving, if you do any actions you will take a -1 to all rolls because of it. If using AC0 armor, this is negated.\n\nYou can also Sprint up to two range bands (Medium Range) at a blistering pace.\n\nYou can do actions while sprinting, but not too well. you suffer a -1 to all actions while sprinting. If using AC0 armor, this is reduced to 0."
   },
   {
-    "name": "Triple Time",
-    "category": "movement",
-    "type": "Movement",
-    "color": "bg-neutral-800/80",
-    "icon": "/MovementAction2.png",
-    "description": "[Movement]\nConsume your standard action for another instance of movement (2 range bands), allowing you to move in a deadprint towards a destination.\n\nCan only do bonus actions once you arrive at your destination- and with a -2 malus to all actions done during movement."
-  },
-  {
     "name": "Prone",
     "category": "movement",
-    "type": "Movement",
     "color": "bg-neutral-800/80",
+    "type": "Movement",
     "icon": "/MovementAction2.png",
     "description": "[Movement] [Stance]\nGet supine/on your belly or mount your rifle on some cover.\n\nWhile prone you gain the bonuses of being Mounted as well as a +1 bonus to stealth rolls if moving, or a +1 bonus to disguise if still. Alongside these, when rolling against explosives you gain a +1 bonus.\n\nThe distance you can cover is reduced by one range band.\n\nYou make little noise while prone, and can easily sneak under vehicles and into vents if need be.\n\nHowever, you also suffer a -3 to all defensive close combat rolls, and a -2 to all movement related rolls [Acrobatics]."
   },
   {
     "name": "Mantle",
     "category": "movement",
-    "type": "Movement",
     "color": "bg-neutral-800/80",
+    "type": "Movement",
     "icon": "/MovementAction2.png",
-    "description": "[Movement] [Elevation]\nMantle onto cover\n\nWhen mantling, you are able to increase your elevation, or decrease it by jumping down to a lower level. To do so, make a jump test against 2+ your armor class. On success, you reach the elevation you want to be at. Upon failure, you fall and abide by falling rules. If the fall causes no wounds, you become winded instead, taking a -1 malus to your next action.\n\nWhen mantling onto cover, you make an action test against 2+ your armor class. Mantling onto standard cover or a vehicle grants a transition-level elevation boost and functions as a transition between elevations while also allowing you to shoot over tall cover. Mantling onto Tall Cover grants a full elevation bump to the next elevation.\n\nWhile mantled, you are no longer considered in cover; you cannot be shielded by the object you're standing on top of. You may still gain cover from Tall Cover if you’re on top of normal cover, or a soft or hard wall if on top of tall cover, in a hex adjacent to what you're standing on (e.g. mantled on a car being used as cover, with a Tall Cover wall in the adjacent hex you can peek over)."
+    "description": "[Movement] [Elevation]\nMantle onto cover\n\nWhen mantling, you are able to increase your elevation, or decrease it by jumping down to a lower level. To do so, make a jump test against 2+ your armor class. On success, you reach the elevation you want to be at. Upon failure, you fall and abide by falling rules. If the fall causes no wounds, you become winded instead, taking a -1 malus to your next action. \n\nWhen mantling onto cover, you make an action test against 2+ your armor class. Mantling onto standard cover or a vehicle grants a transition-level elevation boost and functions as a transition between elevations while also allowing you to shoot over tall cover. Mantling onto Tall Cover grants a full elevation bump to the next elevation.\n\nWhile mantled, you are no longer considered in cover; you cannot be shielded by the object you're standing on top of. You may still gain cover from Tall Cover if you’re on top of normal cover, or a soft or hard wall if on top of tall cover, in a hex adjacent to what you're standing on (e.g. mantled on a car being used as cover, with a Tall Cover wall in the adjacent hex you can peek over). "
+  },
+  {
+    "name": "Double Time",
+    "category": "movement",
+    "color": "bg-neutral-800/80",
+    "type": "Movement",
+    "icon": "/MovementAction2.png",
+    "description": "[Offensive] [Movement]\nGo the extra mile.\n\nAllows you consume your bonus action to move an extra range band (up to long range) in a pinch at the cost of a compounding -1 malus to all rolls taken during or after moving."
+  },
+  {
+    "name": "Triple Time",
+    "category": "movement",
+    "color": "bg-neutral-800/80",
+    "type": "Movement",
+    "icon": "/MovementAction2.png",
+    "description": "[Movement]\nConsume your standard action for another instance of movement (2 range bands), allowing you to move in a deadprint towards a destination.\n\nCan only do bonus actions once you arrive at your destination- and with a -2 malus to all actions done during movement."
   }
 ]

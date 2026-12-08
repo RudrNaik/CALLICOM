@@ -23,7 +23,7 @@ const marked = new Marked({ gfm: true });
 const here = path.dirname(fileURLToPath(import.meta.url));
 const rulebookPath = path.resolve(
   here,
-  "../../../documents/CALAMARI_TTRPG_HANDBOOK.md",
+  "../../../documents/CALAMARI TTRPG HANDBOOK.md",
 );
 
 const raw = fs.readFileSync(rulebookPath, "utf-8");
@@ -160,13 +160,16 @@ function exportToFile(data, name) {
 export function main(content) {
   let counter = 0;
   let sections = [];
-  for (let i = counter; i < 1316; i++) {
+  let endString = "## **Light Weapons**"
+  for (let i = counter; i < content.length; i++) {
     //console.log(content[i]);
 
-    if (startsWithPound(content[i])[0]) {
+    if (startsWithPound(content[i])[0] && content[i] != endString) {
       let jsonSections = buildJSONSectionRecursive(content, i, sections);
 
       i = jsonSections[1] - 1;
+    } else {
+      break;
     }
   }
 
