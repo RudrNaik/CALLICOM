@@ -904,7 +904,7 @@
                         "slot": "Headgear",
                         "tier": 3,
                         "flavor": "Using a clip-on system, your ARDs can now inherently show thermal and night vision individually with a seamless transition.",
-                        "effect": "You can now freely swap between Night Vision and Thermal in one package."
+                        "effect": "You can now gain the effects of Night Vision and Thermal at the same time, without maluses."
                     },
                     {
                         "id": "throughDarkestNight_roundBandolier",
@@ -1212,7 +1212,7 @@
                         "slot": "Vest",
                         "tier": 1,
                         "flavor": "State of the art composite ballistic plates that retain level IV protection for a fraction of the weight.",
-                        "effect": "Removes malus for sprinting and shooting."
+                        "effect": "Reduces movement maluses by 1."
                     },
                     {
                         "id": "soheisDojo_windPunchSpeedloader",

@@ -393,7 +393,7 @@
         "id": "grenades",
         "title": "Grenades",
         "class": "None",
-        "rulesText": "Handy little tools in a pinch, throwables come in a variety of shapes and sizes with each one designed to carry out a specific task. These tasks range from stealth assassination, infantry removal, concealment, disorientation and anti-armour.\n\n When most grenades are thrown in combat, it prompts an opposed roll of the attacker's [Throw] against a defender's choice of action depending on the grenade. When out of combat, it requires an [Alertness] check to react in time, and then roll for their defensive action.\n\n Grenades can be thrown to medium range without issues, but at long range take a -1 malus and cannot be thrown further. \n\n When rolling for acrobatics to evade, An MOS greater than 2 has the defender still standing, else- they are considered prone at the start of their next turn if they succeed. When bracing as a reaction, the character is considered bracing at the start of their next turn.",
+        "rulesText": "Handy little tools in a pinch, throwables come in a variety of shapes and sizes with each one designed to carry out a specific task. These tasks range from stealth assassination, infantry removal, concealment, disorientation and anti-armour. Or in some cases, just take the space of grenades too.\n\nWhen most grenades are thrown in combat, it prompts an opposed test of the attacker's [Throw] against a defender's choice of action depending on the grenade. When out of combat, it requires an [Alertness] check to react in time, and then roll for their defensive action.\n\nGrenades can be thrown to medium range without issues, but at long range take a -1 malus and cannot be thrown further.\n\nGrenade AOEs are measured as the hexes away from the location the grenade lands When determining if a grenade would affect a target, first determine if the target is within the AOE, then if there is a piece of cover that would be able to block it per LOS rules, if the surface can’t block it- they will be affected by the explosive, otherwise they’re unaffected. Explosive munitions will destroy Cover, Tall Cover, Soft Walls and some vehicles depending on what it is.",
         "description": "Shit's rigged to blow get the fuck back-"
     },
     {
@@ -431,6 +431,15 @@
         "cost": 2500,
         "description": "Knife to meet you. [Cackling]",
         "rulesText": "[Throw][Stealth]\n 7 DMG. | No AOE \n  When thrown in combat, prompts [Throw] vs [Acrobatics]. Makes no noise, and can be aimed to debilitate a target if need be."
+    },
+    {
+        "id": "coagStim",
+        "title": "Coagulative Stimulant",
+        "parentId": "grenades",
+        "class": "All",
+        "cost": 2500,
+        "description": "Stimming!",
+        "rulesText": "[Medical]\nWhen applied, negate your wound modifier on tests for 2 turns."
     },
     {
         "id": "passives",

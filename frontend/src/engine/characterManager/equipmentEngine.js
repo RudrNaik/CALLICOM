@@ -22,8 +22,8 @@ const CLASS_TO_GEARSET_KEY = {
 export const GEAR_TIER_PRICES = {
   1: 3000,
   2: 5000,
-  3: 10000,
-  4: 14000,
+  3: 9000,
+  4: 12000,
 };
 
 /** The 4 selectable gear slots, keyed as stored on Equipment.gearSlots. */
