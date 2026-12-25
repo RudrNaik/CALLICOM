@@ -108,7 +108,7 @@ export default function MapManagerPanel({
           </div>
 
           <div className="flex items-center gap-2">
-            <label className="text-xs text-neutral-400 w-10">Cols</label>
+            <label className="text-xs text-neutral-400 w-10">Rows</label>
             <input
               type="number"
               min={1}
@@ -117,7 +117,7 @@ export default function MapManagerPanel({
               onChange={(e) => setCols(Number(e.target.value))}
               className="w-16 bg-neutral-800 border border-white/15 rounded-xs px-2 py-1 text-xs"
             />
-            <label className="text-xs text-neutral-400 w-10">Rows</label>
+            <label className="text-xs text-neutral-400 w-10">Cols</label>
             <input
               type="number"
               min={1}

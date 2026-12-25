@@ -126,7 +126,7 @@ function buildJSONSectionRecursive(content, startLineIndex, sections) {
 
 /**
  * Renders a section's output from MD to HTML to ensure we dont have to try and use react-markdown for optimization.
- * We use dangerouslySetInnerHTML in the react components, but the JSON data is internala and we know what it'll always be.
+ * We use dangerouslySetInnerHTML in the react components, but the JSON data is internal and we know what it'll always be.
  * Need to find a better solution but I also dont have all the time in the world.
  * @param {*} section a section from buildJSONSectionRecursive.
  * @param {*} index the section's position, used for its id.

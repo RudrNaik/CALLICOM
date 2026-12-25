@@ -14,6 +14,7 @@ import {
   isMixedGadget,
   isExpendableGadget,
   getInitialGadgetAmmo,
+  getCharSecGadget,
   updateMixedGadgetAmmo,
   useExpendableGadget,
   resupplyExpendableGadget,

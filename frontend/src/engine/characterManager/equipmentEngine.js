@@ -1,6 +1,6 @@
 import equipmentData from "../../data/Equipment.json";
 import classSkills from "../../data/classSkills.json";
-import gearSetData from "../../data/geasrSets.json"
+import gearSetData from "../../data/geasrSets.json";
 
 /**
  * geasrSets.json are in camelCase while the names in the character objects have proper titling- this serves to just map the two values together for ease of use.
@@ -220,7 +220,7 @@ export const getSecondaryGadgetForClass = (character, source = "main") => {
   const className = source === "multi" ? character.multiClass : character.class;
   const classGadget = classSkills[className].classGadget.id;
   if (className && classSkills[className]) {
-    return getGadget(classGadget);    
+    return getGadget(classGadget);
   }
   return null;
 };
@@ -245,9 +245,7 @@ export const getArmorClassDescription = (armorClass) => {
   }
 };
 
-/*
---------------------- GEARSET STUFF ---------------------
-*/
+// ------------------------------------ Gearset Logic ----------------------------------------------
 
 /**
  * Takes the gearset slot's key and converts it into a title.
@@ -395,7 +393,7 @@ export const getOwnedGearPiecesBySlot = (gearsets, slotKey, logs) => {
   );
 };
 
-// --- Gadget Ammo Logic ---
+// ------------------------------------ Gadget Ammo Logic ----------------------------------------------
 
 export const MIXED_GADGETS = [
   "spec-ammo",
@@ -432,7 +430,7 @@ export const isExpendableGadget = (gadgetId, config = null) => {
 
 /**
  * clamps a number between n and 0.
- * @param {*} n an number 
+ * @param {*} n an number
  * @returns {number} the number, clamped between 0 and inifnity.
  */
 export const clamp0 = (n) => (Number.isFinite(n) ? Math.max(0, n) : 0);
@@ -470,21 +468,30 @@ export const getGadgetAmmoMax = (config = {}) => {
  * @param {*} gadgetId the gadget id
  * @param {*} classGadget a character's class gadget
  * @param {*} config the config for that gadget
- * @returns 
+ * @returns
  */
 export const getEffectiveMax = (gadgetId, classGadget, config) => {
   let base = getGadgetAmmoMax(config) || config?.max || 0;
   if (
     isExpendableGadget(gadgetId, config) &&
-    classGadget === "Extra Rounds" &&
+    classGadget === "xtraRounds" &&
     (gadgetId === "rocket-launcher" ||
       gadgetId === "wire-launcher" ||
       gadgetId === "guided-launcher")
   ) {
     base *= 2;
   }
+
+  console.log(base);
+
   return base;
 };
+
+export const getCharSecGadget = (character) => {
+  const gadgetSource = character.equipment.secondaryGadgetSource; 
+  const secGadget =  getSecondaryGadgetForClass(character, gadgetSource); 
+  return secGadget;
+}
 
 /**
  * Gets the gadget's header for the ammo. Essentiaally goes "What fluff text fits this gadget"
@@ -554,7 +561,7 @@ export const hasExplicitGadgetAmmo = (
  * @param {*} config the config for the gadget
  * @param {*} isExpendable if it is expendable
  * @param {*} effectiveMax the max for the gadget.
- * @returns 
+ * @returns
  */
 export const getGadgetAmmoText = (
   gadgetId,
@@ -581,11 +588,11 @@ export const getGadgetAmmoText = (
 
 /**
  * Sanitizes the gadget ammo before storage.
- * @param {*} obj 
- * @param {*} isMixed 
- * @param {*} isExpendable 
- * @param {*} optionIds 
- * @param {*} effectiveMax 
+ * @param {*} obj
+ * @param {*} isMixed
+ * @param {*} isExpendable
+ * @param {*} optionIds
+ * @param {*} effectiveMax
  * @returns {object}
  */
 export const sanitizeGadgetAmmo = (

@@ -154,6 +154,8 @@ const EquipmentSelection = forwardRef(function EquipmentSelection(
     [character.class, character.multiClass, secondaryGadgetSource],
   );
 
+  //console.log(secondaryGadget);
+
   const safeGearSlots = useMemo(() => gear?.gearSlots ?? {}, [gear?.gearSlots]);
 
   const safeGrenades = Array.isArray(gear?.grenades) ? gear.grenades : ["", ""];
