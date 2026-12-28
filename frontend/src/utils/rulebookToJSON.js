@@ -30,7 +30,7 @@ const raw = fs.readFileSync(rulebookPath, "utf-8");
 const { content } = matter(raw);
 
 // Specifically replaces ﻿ due to it creating rectangles in the UI. No good.
-const lines = content.replace(/\v/g, "<br>").replace(/﻿/g, "").split("\n");
+const lines = content.replace(/\v/g, "<br>").replace(/[`\uFEFF]/g, "").split("\n");
 
 /**
  * Checks if a string would be a markdown header, denoted by the line starting with some amount of `#` without any leading spaces.

@@ -1,11 +1,11 @@
-# ![][image1]
+# `![][image1]`
 
-***A SpinyNA studios and TGG Arts modification of [SCUMM](https://blog.guildredemund.net/wp-content/uploads/2014/12/SCUMM-basic-rules-v0.2.pdf)***  
+***`A SpinyNA studios and TGG Arts modification of SCUMM`***  
 ---
 
-# **Character Creation**
+# **`Character Creation`**
 
-## **Attributes**
+## **`Attributes`**
 
 Attributes are your ‘core’ skills and are divided into 4 categories:
 
@@ -19,7 +19,7 @@ Attributes are your ‘core’ skills and are divided into 4 categories:
 
 Each character starts with their attributes at zero. Zero is the number an average person has in all his abilities. The player has 5 points (or 125 XP) they can spend across the four categories, with each category having a cap of 4 points. Scores above 4+ are essentially superhuman or mechanical only and beyond the scope of most characters.
 
-## **Derived Attributes**
+## **`Derived Attributes`**
 
 | Combat Sense: 1 \+ Intelligence \+ Spirit  | Health: Average of Body and Spirit, rounded up. |
 | :---- | :---- |
@@ -42,7 +42,7 @@ Each character starts with their attributes at zero. Zero is the number an avera
 
 ---
 
-# **Skills**
+# **`Skills`**
 
 Skills are subcategories to attributes but their uses are not exclusively limited to them thanks to each character's chosen class, detailed further below. Each character gets 40 skill points total, the first 25 of which are defined by the chosen class of the character, and the other 15 are for the player to choose what to spend them on.
 
@@ -62,7 +62,7 @@ Class allotted skill points are divided into 25 dedicated to making four skills 
 
 ---
 
-## **Alertness Skills**
+## **`Alertness Skills`**
 
 **Light Weapons**  
 **Specializations:** Specific weapon families  
@@ -93,7 +93,7 @@ The Tinker skill allows a character to repair, modify, and or create machinery u
 Drive does exactly what it says, measuring your knowledge and skill driving land, sea and air vehicles, as well as combat drones. This can be measured in terms of checks to see if you can drive vast distances, or if you can drive under pressure. For example if you are driving while you are being chased, you may have to take a roll to escape your pursuers or whether you can avoid your vehicle being damaged by them. Failure driving can have dire consequences, ranging from vehicle damage making future drive checks harder, or in the worst cases can lead to you crashing.  
 ---
 
-## **Body Skills**
+## **`Body Skills`**
 
 **Acrobatics**  
 **Specialization:** Balancing, gymnastics, dodging  
@@ -125,7 +125,7 @@ The CQC skill measures the proficiency of a character in close-range combat usin
 
 ---
 
-## **Intelligence Skills**
+## **`Intelligence Skills`**
 
 **Politics**  
 **Specialization:** Geopolitics, Corporate politics, National Politics  
@@ -157,7 +157,7 @@ While nowhere as specialized as true scientific skills (which are beyond the sco
 
 ---
 
-## **Spirit Skills**
+## **`Spirit Skills`**
 
 **Disguise**  
 **Specializations:** Camouflage, Woodland concealment, Urban Concealment, Hidden in Shadows, Impersonation  
@@ -189,7 +189,7 @@ Notice is the ability to perceive details that may be otherwise overlooked. This
 
 ---
 
-# **Classes**
+# **`Classes`**
 
 Classes define a character's specific role throughout a campaign. Each class has specific gadgets allocated to them to help the character perform and, eventually, excel in their job role. There are four major class categories with 2 specializations per category.
 
@@ -200,7 +200,7 @@ For 20 Exp, a character can multiclass into any of the other classes and get acc
 | Rifleman | Combat Engineer | Fire Support | Sharpshooter |
 | Raider | Technical Engineer | Medic | Trapper |
 
-## **Assault**
+## **`Assault`**
 
 **Rifleman**  
 Rifleman is your go-to all-arms expert, being effective at medium-engagement distances using a mixture of assault rifles, battle rifles, and grenades. The Rifleman is arguably the most versatile class but also the most simple.
@@ -251,7 +251,7 @@ Raider is an expert at getting into anywhere, loud or quiet and being the tip of
    
 ---
 
-## **Engineer**
+## **`Engineer`**
 
 **Combat Engineer**  
 Combat engineers are specialists in destroying emplacements, vehicles, and more with launchers and mines. This is the only class with access to Rocket Launchers and Anti-Material rifles such as the Carl Gustav Recoilless Rifle and the M82A1 Anti Materiel Rifle.
@@ -299,7 +299,7 @@ Standoff munitions is the name, drones are the game. Technical Engineers are exp
 
 ---
 
-## **Support** 
+## **`Support`** 
 
 **Fire Support**  
 Experts in putting lead downrange and mortar arcs, Fire Support focuses on suppression and indirect fire. Supports get **exclusive** access to ***LMGs, MP-APS*** and the ***X-90 remote mortar system***
@@ -354,7 +354,7 @@ Medics are the backbone of any good fire team and are the only class focused on 
    
 ---
 
-## **Recon**
+## **`Recon`**
 
 **Sharpshooter**  
 Expert marksman, the Sharpshooter Class focuses on eliminating targets of opportunity or high-threat enemies with DMRs and Sniper Rifles. Sharpshooters get **exclusive** access to **sniper rifles** and equipment such as BUDDI HUD, Surveillance Drones, and special rounds for their rifles
@@ -406,11 +406,11 @@ Unlike their close Sharpshooter cousins, Trappers focus on ambushes with traps a
 | Carbine Families SMG families Tracking Disguise Intelligence gathering Surveillance Interfacing Takedowns Rucking |
 | :---- |
 
-# **Character Progression**
+# **`Character Progression`**
 
 Every mission, or from specific achievements, tasks, and more- each character is rewarded with anywhere between one and five XP points, as the GM sees fit. XP points can be spent in a number of ways to allow your character to grow throughout a campaign.
 
-## **Skill Improvement**
+## **`Skill Improvement`**
 
 The main way XPs may be spent is through the purchase of new skill points. All new skill points must be purchased at level one and it is recommended that players develop a background element to how their characters acquired that skill. Skills are improved one at a time; levels cannot be skipped over in order to save XP.
 
@@ -418,19 +418,19 @@ The main way XPs may be spent is through the purchase of new skill points. All n
 | :---- | :---- | :---- | :---- | :---- |
 | XP Cost | 1 | 5 | 15 | 30 |
 
-## **Skill Specialization**
+## **`Skill Specialization`**
 
 A character may obtain a Skill Specialization for 5 XP. This gives the character a \+1 bonus to his Skill test totals under certain conditions. For example, a rifleman may choose a specialization in the Assault Rifle family: Bullpup Rifles- thus adding a \+1 bonus to every roll made while using any form of Bullpup Rifle. The skill descriptions include suggested specializations, but the Gamemaster and players can add more should they wish. A character may purchase multiple different specializations in the same Skill, but no more than one specialization (i.e. \+1 bonus, maximum) can be applied on a single die roll. 
 
-## **Attribute Improvement**  
+## **`Attribute Improvement`**  
 
 Improving the character’s Attributes is possible but costly in XP to reflect the time and deep commitment required. Raising one Attribute by one point costs 30 XP. Alternatively, if your character completes an arc and with GM approval, you can also improve an Attribute by one. An attribute may usually not be raised higher than \+3 this way. Beyond the purely rule-oriented issues, the player should also come up with detailed background information on the process – perhaps his character spends his free nights at the gym or the library?  
 
-## **Multiclassing**
+## **`Multiclassing`**
 
 Multiclassing allows a character to gain another class’s gadgets, secondary gadgets, as well as access to that class’s unique weapons (Such as Sniper Rifles which are locked to Sharpshooters). To multiclass, a character needs to spend 15 XP and declare the other class they are multiclassing into.
 
-## **Emergency Dice**  
+## **`Emergency Dice`**  
 
 Everyone gets a certain number of lucky breaks in life. To represent these lucky breaks, any or all XP earned can be converted to Emergency Dice, up to a max of four, which are then spent to boost crucial die rolls. Each XP spent buys one Emergency Die. When spent, these are added to the dice already available for the roll. Unless the Gamemaster disagrees, up to four Emergency Dice may be spent on any single roll.
 
@@ -440,7 +440,7 @@ As well, Emergency dice can be used after cognition based rolls to try them agai
 
 Emergency Dice can also be used, in an emergency, as a consumable resource to give to the GM to alter an outcome, learn something new, or more as the GM offers. This is dependent on the GM, and may not be used at all during a campaign.
 
-# **Dice Rolling and Tests**
+# **`Dice Rolling and Tests`**
 
 The system uses the traditional six-sided die when making any test. In a skill or attribute test, the number of six-sided dice rolled is equal to the skill level of the character involved. When two or more dice are rolled simultaneously, their results are not added together. Instead, the highest value rolled is considered to be the outcome of the die roll. If a character’s skill is zero, or modifiers alter the amount of dice rolled to be less than zero, you roll two dice and use the lower number as the outcome before taking into account non-dice maluses or bonuses.
 
@@ -448,23 +448,23 @@ If the outcome of your test is “1”, the result is a Fumble and counts as an 
 
 Modifiers are added to the total of a die roll. If negative modifiers lower the total below zero, the final result is zero.
 
-## **Taking Average**
+## **`Taking Average`**
 
 When the character is not in a rush or being hurried or threatened, they are allowed to take 2 plus their skill level as a die result rather than roll for the action the character is attempting. This makes it possible to be automatically successful at tasks that are routine for someone at a given skill level.
 
-## **Taking High**
+## **`Taking High`**
 
 When the character has plenty of time (10 times the normal duration required for a given activity) and is not in a situation where a Fumble would be seriously harmful, They are allowed to take 4 plus the skill level as a die result rather than roll for the action the character is attempting. This allows characters to achieve high end results by spending enough time and effort on them.
 
-## **Focusing**
+## **`Focusing`**
 
 When making a non-opposed action test, a character is allowed to exchange up to 3 dice from their roll for an equivalent bonus to their final result. This can stack with specialization, but you cannot consume E-Dice or any dice gained from bonuses (EG: Dice gained from Rally) in this way.
 
-## **Fumbles**
+## **`Fumbles`**
 
 A Fumble is a mistake or mishap that can spell disaster. It is not necessarily caused by the incompetence of the character and may be the result of environmental factors. In general, the lower the skill level, the more likely something will go wrong. A Fumble counts as a result of 1, to which modifiers are applied (which means the test may even succeed, with enough positive modifiers), but something bad happens — the gun jams, the round kick hits the opponent but the character pulls a groin muscle, etc. The GM determines what happens.
 
-## **Action Tests** 
+## **`Action Tests`** 
 
 Many actions involve an element of chance. In such situations, an Action Test is called for. Action tests consist of a die roll whose result is compared to a fixed difficulty value called a Threshold; a higher Threshold indicates a more difficult situation. 
 
@@ -484,21 +484,21 @@ If the die roll, with all modifiers (Attribute, situation, gear, etc.) added, su
 
 If the die roll, again with modifiers added, is less than the Threshold, the test fails. The degree of failure is defined by the Margin of Failure (MoF): a value equal to the Threshold minus the die roll plus modifiers. A high Margin of Failure indicates a miserably failed action test. For example, a MoF of 1 would be a close call, while a MoF of 6 would be a real (and potentially deadly) failure. If the total die roll and the Threshold are equal, a draw occurs. In role playing situations, draws are often interpreted as marginal successes or ambiguous results.
 
-## **Skill/Attribute Tests**
+## **`Skill/Attribute Tests`**
 
 The skill test is the most common form of action test in the game. The number of dice rolled in a skill or attribute test is equal to the level of the skill or attribute being used for that particular test. The appropriate modifiers (Normal and dice bonus and maluses) are added to the result. 
 
-## **Opposed Action Tests**
+## **`Opposed Action Tests`**
 
 Sometimes, two individuals will oppose each other’s actions. When two or more individuals oppose each other’s actions, an Opposed Action Test is called for. Each opponent makes a die roll using the appropriate Attribute or skill as Attackers or Defenders. Compare them: the highest result wins the test. The Margin of Success of an Opposed Action Test is equal to the winner’s roll minus the loser’s roll. If more than two participants are involved, separate Margins of Success are worked out between each of the participants as needed. 
 
 Tied results are draws; draws are wins for the Defender.
 
-## **Accumulated Successes**
+## **`Accumulated Successes`**
 
 Some tasks require a long time and some effort to accomplish. While a very skilled person could conceivably pull it off in one skill test, it is very unlikely (and downright impossible for some tasks, such as designing a new aircraft). Extended tasks will have not only an associated Threshold, but also an associated MoS requirement. For instance, dislodging a stuck bulkhead might require a Body test versus 6, with an associated MoS requirement of 10\. Each successful test budges the bulkhead a little and opens it completely once ten points of MoS are accumulated. Many tasks fit this rule, especially when time or a measure of progress is critical: hunting through a database/file cabinet for a specific piece of information, hotwiring a car, opening a lock when under fire, etc. 
 
-# **Initiative**
+# **`Initiative`**
 
 Initiative determines who acts first each combat round and is used to sort combatants into **Combat Batches**. All combatants roll an opposed Combat Sense test, no Margin of Success is used, only the raw result.
 
@@ -516,7 +516,7 @@ Some enemies may be able to be part of more than one combat batch depending on t
 
 If two parties both have guaranteed initiative against a shared third party, they flip a coin to determine order between themselves. If two parties both have guaranteed initiative against each other, the effect is negated and they roll combat sense against one another as usual.
 
-# **Combat**
+# **`Combat`**
 
 During Combat, and on their turn, characters may choose to perform multiple actions out of the action pool of one **Standard Action**, a **Bonus Action**, and **Movement**. Taking multiple actions that require tests in a turn can incur a **Multi Action Penalty** 
 
@@ -524,11 +524,11 @@ The **Multi Action Penalty (MAP)** occurs when a character initiates a test from
 
 This malus applies and is only caused from tests the character chooses to make. It does not apply to tests prompted or forced by an external source (e.g. Suppression, Movement) and opposed checks made as the defender.
 
-# **Action Types**
+# **`Action Types`**
 
 Actions are split into 3 categories **Standard**, **Bonus**, and **Movement**
 
-### **Main Actions**
+### **`Main Actions`**
 
 **Standard** actions include things such as **shooting**, **throwing** grenades, or **readying** yourself are your standard offensive or defensive actions. These actions are affected by movement, which will apply a negative modifier depending on the movement speed. These actions can only be done once per turn, and are usually action, or opposed action tests of some kind. These actions can also be used as **Bonus Actions**
 
@@ -536,15 +536,15 @@ Actions are split into 3 categories **Standard**, **Bonus**, and **Movement**
 
 **Movement** actions allow a character to move across a space, over a specific amount of range bands. Depending on the distance, it may consume your **Bonus** or **Standard** action. Movement may cause tests depending on what the character is trying to do, such as leap across a gap, or climb up a wall.
 
-### **Unique Actions**
+### **`Unique Actions`**
 
 **Eyes Up**, a miscellaneous action for anything not described by the normal actions and is listed as a bonus action. But can also become a standard action depending on what the GM rules for the specifics.
 
 **Readying:** is a Standard Action and allows the character to do something even after their turn is over. It is essentially a way of holding one’s action until a specified event occurs. An example of readying is, “I draw my gun and will shoot anything that comes out of that doorway.” Should someone walk out of the doorway, before that person can perform any actions the readied character may fire at them. If the turn ends and the Readied Action does not come up, a character may choose to stay readied into the next round, or exit the readied state and make a standard action as normal. A character can remain with their Readied Action for a maximum of five turns.
 
-# **Standard Actions**
+# **`Standard Actions`**
 
-### **Shoot**
+### **`Shoot`**
 
 Tags: **\[Offensive\]\[Shoot\]**  
 Fire away.
@@ -555,7 +555,7 @@ Shooting is an opposed action test between an attacker's respective weapon skill
 
 Abides by ranged combat rules. You can peek 1 hex in any direction to get line of sight on a target.
 
-### **Throw**
+### **`Throw`**
 
 Tags: **\[Offensive\]\[Throw\]**  
 Throw something hard.
@@ -564,7 +564,7 @@ Throw a grenade or a throwable object/gadget at an enemy, reduces gadget/grenade
 
 Throwing at an individual is usually an opposed action test between an attacker's throw skill and a defender's acrobatics skill, or any other skill depending on the specific grenade or item thrown. Upon success, the defender is able to get out of the way, but is forced out of cover for the rest of the turn. If they have an MOS less than 2 with their result, they are knocked **Prone**
 
-### **Close Combat**
+### **`Close Combat`**
 
 Tags: **\[Offensive\] \[CQC\]**  
 Get up close and personal.
@@ -577,7 +577,7 @@ All attacks with hands are CQC, all attacks utilizing an object as a weapon are 
 
 CQC attacks inflict **Temporary Wounds** that can be removed using Recover, and are removed upon exiting combat.
 
-### **Ready**
+### **`Ready`**
 
 Tags: **\[Support\]**  
 Ready yourself for a trigger.
@@ -586,14 +586,14 @@ When readying you can hold an action until a specified event occurs. Such as a d
 
 When readied, you will enact the action even out of your own turn.
 
-### **Overawe**
+### **`Overawe`**
 
 Tags: **\[Offensive\] \[Intimidate\]**  
 Make a show of force.
 
 When trying to overawe- the character makes an Intimidate test. Each hostile within Close range and line of sight makes a Spirit test with that result as the threshold. On a failure, they take their MOF as a malus to their next offensive test. This can only be used once per encounter before it becomes dull.
 
-### **Disengage**
+### **`Disengage`**
 
 Tags: **\[Defensive\]**  
 Disengage from a fight and slip away.
@@ -604,7 +604,7 @@ When moving while disengaged, you will roll stealth tests against the alertness 
 
 You can also search for disengaged enemies using **Eyes Up**, and prompt a notice test against a defender’s Disguise test.
 
-### **Rally**
+### **`Rally`**
 
 Tags: **\[Support\] \[Leadership\]**  
 Rally your team and other allies.
@@ -618,14 +618,14 @@ Once per encounter a team member can rally the whole team, using a leadership te
 
 Only comes into effect if roleplayed out.
 
-# **Bonus Actions**
+# **`Bonus Actions`**
 
-### **Eyes Up**
+### **`Eyes Up`**
 
 Tags: **\[Misc\] \[Environmental\] \[Opportunistic\]**  
 Do an action not encompassed by any standard one. The specific effects and actual action are determined by the GM.
 
-### **Brace**
+### **`Brace`**
 
 Tags: **\[Defensive\] \[Stance\]**  
 Brace yourself against cover.
@@ -634,14 +634,14 @@ When bracing, you get an extra \+1 bonus to your armor rolls, however, it reduce
 
 Can be used out of turn as a reaction, and applies the maluses immediately on your next turn.
 
-### **Mount**
+### **`Mount`**
 
 Tags: **\[Offensive\] \[Stance\]**  
 Mount your rifle against cover
 
 When mounted onto cover, you get an extra \+1 to your weapon rolls. However, mounting restricts your movement by 1 range band until the turn after you unmount or leave cover.
 
-### **Intimidate**
+### **`Intimidate`**
 
 Tags: **\[Offensive\] \[Intimidate\]**  
 Intimidate your foes or others for compliance.
@@ -650,7 +650,7 @@ The character makes an Intimidate test opposed by the target's Spirit. If the ta
 
 When used repeatedly against the same character in an encounter, the Intimidate test takes a compounding \-1 malus.
 
-### **Coordinate**
+### **`Coordinate`**
 
 Tags: **\[Support\] \[Leadership\]**  
 Plan with your battle buddy.
@@ -664,14 +664,14 @@ The character makes a leadership test and either gives direction or a command to
 
 Only comes into effect if roleplayed out.
 
-### **Deploy**
+### **`Deploy`**
 
 Tags: **\[Offensive\]**  
 Deploy or use a gadget.
 
 Certain gadgets may end your turn immediately.
 
-### **Reload**
+### **`Reload`**
 
 Tags: **\[Support\]**  
 Reload your selected weapon, restoring your round count to full.
@@ -680,7 +680,7 @@ When reloading with ammunition in the mag, it will apply a \-1 malus to your sho
 
 Reloading from empty applies a \-1 to all actions that turn.
 
-### **Patch Up/Repair**
+### **`Patch Up/Repair`**
 
 Tags: **\[Support\] \[Medical\] \[Tinker\]\[Repair Tool\]**  
 Patch yourself or someone else up. Or repair vehicles, equipment, and drones
@@ -693,9 +693,9 @@ When repairing, roll with tinker to determine the amount of wounds of damage rep
 
 For drones or specific parts that use HP, multiply the result by 3 for how much HP is repaired.
 
-# **Movement Actions**
+# **`Movement Actions`**
 
-### **Move/Sprint**
+### **`Move/Sprint`**
 
 Tags: **\[Movement\]**  
 Move within one range band (Close Range).
@@ -706,7 +706,7 @@ You can also Sprint up to two range bands (Medium Range) at a blistering pace.
 
 You can do actions while sprinting, but not too well. you suffer a \-1 to all actions while sprinting. If using AC0 armor, this is reduced to 0\.
 
-### **Prone**
+### **`Prone`**
 
 Tags: **\[Movement\] \[Stance\]**  
 Get supine/on your belly or mount your rifle on some cover.
@@ -719,7 +719,7 @@ You make little noise while prone, and can easily sneak under vehicles and into 
 
 However, you also suffer a \-3 to all defensive close combat rolls, and a \-2 to all movement related rolls \[Acrobatics\].
 
-### **Mantle**
+### **`Mantle`**
 
 Tags: **\[Movement\] \[Elevation\]**  
 Mantle onto cover
@@ -730,23 +730,23 @@ When mantling onto cover, you make an action test against 2+ your armor class. M
 
 While mantled, you are no longer considered in cover; you cannot be shielded by the object you're standing on top of. You may still gain cover from Tall Cover if you’re on top of normal cover, or a soft or hard wall if on top of tall cover, in a hex adjacent to what you're standing on (e.g. mantled on a car being used as cover, with a Tall Cover wall in the adjacent hex you can peek over). 
 
-### **Double Time**
+### **`Double Time`**
 
 Tags: **\[Offensive\] \[Movement\]**  
 Go the extra mile.
 
 Allows you consume your bonus action to move an extra range band (up to long range) in a pinch at the cost of a compounding \-1 malus to all rolls taken during or after moving.
 
-### **Triple Time**
+### **`Triple Time`**
 
 Tags: **\[Movement\]**  
 Consume your standard action for another instance of movement (2 range bands), allowing you to move in a deadprint towards a destination.
 
 Can only do bonus actions once you arrive at your destination- and with a \-2 malus to all actions done during movement.
 
-# **Movement Rules**
+# **`Movement Rules`**
 
-### **Movement**
+### **`Movement`**
 
 Movement is when a character is changing positions during a turn. Stances can affect how far a character can move during a turn, and are covered elsewhere. Every character can move up to 2 range bands freely unless impeded by an affliction (eg: Suppression, Debilitated, or Crippled) or in a specific stance that reduces how many range bands they can move. A character will move from point A to point B over a course of a turn- if they choose to stop in the middle to make an action as they are moving to point B, they incur Movement Maluses to any tests made.
 
@@ -771,7 +771,7 @@ Movement is when a character is changing positions during a turn. Stances can af
 | **Double Time** | 1 extra range band | Bonus Action | \-1 malus during and after movement |
 | **Triple Time** | A second instance of movement of up to 2 more range bands | Standard Action | \-2 malus during movement |
 
-### **Stances**
+### **`Stances`**
 
 There are four stances a character can be in: **Standing**, **Prone**, **Bracing**, and **Mounted**. Stances represent a character's positioning and persist between turns until changed. If changed from one stance to another involuntarily, such as from being tripped in CQC or succeeding an acrobatics test with an MOS  less than 2 against a grenade, you don't incur the maluses for leaving your prior stance.
 
@@ -783,29 +783,29 @@ There are four stances a character can be in: **Standing**, **Prone**, **Bracing
 
 **Mounted** is when the character is steadying or nocking their firearm against a corner or wall. This reduces the total range bands you can move by 1, in exchange you gain a flat \+1 bonus to your shooting test. You cannot be bracing or prone while mounting. Upon moving, you leave this state and return to standing. Requires a bonus action to transition into.
 
-### **Climbing**
+### **`Climbing`**
 
 Climbing is a special movement case, since gravity and skill come into play. In order to move up, down or across a wall or slope, a character must make a successful Climbing skill test. Failure means the character makes no progress that round and stays where they are. A failure with a MoF of 4 or greater, or a Fumble, indicates the character has begun to lose his grip and must spend the next round regaining it (with a successful Climbing test). Once the grip is lost, each additional failed test gives a \-1 modifier to further tests (cumulative). When the character can no longer pass the test (i.e., the Threshold cannot be met in any way), they fall. 
 
-### **Falling**
+### **`Falling`**
 
 Falling is very damaging to the body. A number of damage equal to the number of meters fallen is gained. This is compared to the Wound Thresholds, like any other attack (see Injuries, in Damage section). For example, falling one meter causes 1 point of damage; falling two meters causes 2 points of damage, and so on. For example, a four-meter fall would cause, using the 4 points of damage. This is a flesh wound for most people, a badly sprained ankle or a broken wrist perhaps.
 
-### **Jumping**
+### **`Jumping`**
 
 To jump, a character must make a Jump test, modified by your movement speed (+0 for normal movement, \+1 for Double Time, \+2 for Triple time). The basic Threshold is 2+ your armor class; this is modified by the condition(s) of the terrain (+3 if rough; \+6 if slippery; \+9 if crumbling; etc.).
 
-### **Line of Sight**
+### **`Line of Sight`**
 
 Line of sight (LOS) determines whether two characters can see or engage one another. LOS is mutual. Draw a line between the two characters' hexes. If nothing obstructs it, they have LOS. If something obstructs it \-excluding standard cover- they do not have LOS, with one exception for ranged attacks (see Peeking). This applies to everything that relies on sight, including stealth, spotting, and CQC. Elevation also affects LOS and is covered in the elevation section below.
 
 If no clear line exists and no peek could create one, the characters cannot target each other via ranged attacks normally. Attacks into an unseen area take a visibility of \-2 if the weapon can penetrate the surface.
 
-### **Peeking**
+### **`Peeking`**
 
 Peeking allows a character to peek out of cover when making a ranged attack. When behind something obscuring a character’s view, and if moving one more hex in some direction would give them line of sight- they can quickly peek out into that hex, fire, and return to their original hex. This however still uses the distance from their original hex rather than the distance from the hex they are peeking out from. A character does enter the adjacent hex when firing- and can trigger a readied action if applicable.
 
-### **Cover**
+### **`Cover`**
 
 A character is in cover against a ranged attack or a notice test if LOS between them and the attacker exists only because that character would have to peek into an adjacent hex. A character in cover gains \+1 to all defensive armor, stealth, or disguise tests against that attack and can Mount and Brace.  
 Cover is not mutual, even though LOS is. If only one character would need to peek, only that character is in cover. If both would need to peek, both are in cover. If neither needs to, neither is. For example:
@@ -813,7 +813,7 @@ Cover is not mutual, even though LOS is. If only one character would need to pee
 \- Pillars: A defender stands one hex below a single-hex pillar with a shooter on the other side. A ranged attack is possible because either could peek into a side hex, and both are in cover.  
 \- Wall: A defender is one hex down and right of the left end of a five-hex wall. If the shooter has a clear line to the hex directly left of the defender, the defender would need to peek there, so the shooter can fire and the defender gets the \+1 to their defensive test. The shooter isn't in cover, since they don't need to and wouldn’t be able to peek.
 
-### **Elevation**
+### **`Elevation`**
 
 Elevation is measured in **Steps**. Standard ground is 0, and each floor is 2 steps tall, with the next floor starting at its second step. High Ground (teal) is \+2 and Low Ground (green) is \-2. Hexes hashed in an elevation's color are transition hexes and are considered a halfway (±1) between standard ground and that elevation. Cover, walls, and more all adopt the elevation of the area they sit on.
 
@@ -833,9 +833,9 @@ Line of sight is restricted only between characters 2 or more steps apart in ele
 
 **Elevation Overmatch:** A character who is 2 or more steps above a target and within 2 hexes of the edge of their own elevation can see straight down and ignores the lower-ground restriction. Whenever a character targets someone using Elevation Overmatch, the target's cover bonus is negated.
 
-# **Injuries**
+# **`Injuries`**
 
-## **Taking Damage**
+## **`Taking Damage`**
 
 Getting shot hurts. As you collect wounds and near a system shock, you become less and less combat effective, making even the action of shooting back become a struggle. However, you can always heal these wounds with all sorts of medical equipment, and the help of a handy-dandy medic nearby. Just don’t get a painkiller addiction. 
 
@@ -853,7 +853,7 @@ Each instance of damage resolves against your thresholds individually.
 
 **System Shock** is the maximum wound modifier you can sustain before going into shock from the trauma. When your wound modifier matches or exceeds your system shock threshold, you enter DBNO. Your system shock threshold is 5 \+ Health
 
-## **Critical States**
+## **`Critical States`**
 
 When someone goes down in a fight, it can either be by taking in instance of damage that meets or passes the Instant Death threshold, or by going into system shock by the amount of wounds taken. If someone takes enough damage to meet their Instant Death Threshold or wounds to meet or exceed their System Shock threshold, they enter into **DBNO**. Or 'Down But Not Out'.
 
@@ -872,7 +872,7 @@ These maluses and your downs are reset once you return to base, patch yourself u
 
 When a character is **incapacitated**, they are incapable of taking any actions and cannot continue the mission without dedicated medical attention from a Medic, or two AFAKs to stabilize them. A character can only be revived once from an incapacitated state during a mission. On revival, all of their wounds are cleared, and they then take wounds similar to DBNO revival (one deep wound from an AFAK, or one flesh wound from Shock Nanites that is removed their next turn). For the rest of the mission they also suffer a persistent deep wound, a permanent \-2 malus to all tests that cannot be cleared by treatment until they return to base. This wound counts toward the character's system shock threshold. Upon a second incapacitation, the character can no longer continue the mission, and may die at the GM's discretion.
 
-## **Healing and Treatment**
+## **`Healing and Treatment`**
 
 Medical Treatment is used to clear wounds that have been collected over the course of a mission or fight. To clear wounds you need to take a medical skill test and determine the type of wounds from the item used and the amount of wounds cleared from the result.
 
@@ -897,7 +897,7 @@ Each of these have different effects, though the specific nanites are covered in
 \-**IFAKs** are single use and clear only flesh wounds, but a character can consume two as part of the same healing action to get the same effect as an AFAK and clear deep wounds.  
 \-**AFAKs** are single use, clear deep and flesh wounds, but will prioritize clearing deep wounds first and then clearing the equivalent of flesh wounds after (2 flesh wounds for every deep). 
 
-### **Wound Overflow**
+### **`Wound Overflow`**
 
 Wound Overflow prevents instant death. When a character takes an instance of damage that beats or meets their instant death threshold, and is either from a source with this tag or does an action that causes damage taken to be with wound overflow, they take a deep wound and subtract the deep wound threshold from the total damage. Repeat this as long as the remaining damage still meets that threshold. 
 
@@ -905,7 +905,7 @@ Once it doesn’t, repeat this against the flesh wound threshold and take flesh 
 
 You can still meet or exceed the system shock threshold by wound overflow and enter DBNO.
 
-# **Ranged Combat**
+# **`Ranged Combat`**
 
 To attack a wary target within sight and range, the attacker must defeat the defender in an Opposed Skill test. The attacker rolls their skill in the attack form being used (Light, Heavy, Medium Weapons or Throwing). The defender rolls their armor class. Both should apply modifiers as they've tracked them. IE: Range and Pings for attackers, and cover or concealment for defenders.
 
@@ -917,13 +917,13 @@ If the attacker wins the test, the attack hits and the damage is multiplied by t
 
 Shooting through smoke and walls is covered in Penetration. However other versions of ranged attacks can be read below: 
 
-### **Steadying**
+### **`Steadying`**
 
 A character can spend up to 3 combat rounds steadying their aim to improve their odds to hit. Add one die to the attacker’s test per round spent steadying, up to a maximum of \+3. The character may not move while Steadying.
 
 When Steadying, you take a \-1 malus to reactions and your awareness, such as getting away from a grenade or noticing someone sneaking up on you. This doesn't apply to the target you are steadying your aim at, if there is one.
 
-### **Aiming**
+### **`Aiming`**
 
 A character can aim at a specific vehicle or body part (e.g. torso, arm or leg, APS, or wheels).
 
@@ -935,19 +935,19 @@ For torso and limb shots, the target’s wound thresholds are halved (rounded up
 
 You can aim at inanimate objects against a threshold of 2\. 
 
-### **Bursting**
+### **`Bursting`**
 
 Some weapons are capable of burst fire. Burst attacks usually consist of firing a tight burst towards a single opponent. The attacker may decrease a number of his dice, up to a maximum of \-2.
 
 If the attack succeeds, the amount of dice decreased is added to the attack’s Margin of Success, increasing the damage. 
 
-### **Spraying**
+### **`Spraying`**
 
 Some weapons are capable of rapid, automatic fire that can be used to attack multiple targets in a single action by spraying across targets. Thus, people or objects between the targets can be hit as well. A player must declare that they are spraying before any attacks are made. The player then chooses the targets of his attack.
 
 The maximum number of targets that possibly can be attacked is three. All targets must be no more than five hexes apart (if they are, count each set of hexes as a target or every 5m gap). Each attack is rolled separately, and each individual target can be attacked more than once per round by the same weapon. This attack consumes the same amount of ammo as a normal firing action, multiplied by the amount of times fired. 
 
-### **Suppressing**
+### **`Suppressing`**
 
 Suppression is unique to machine guns and allows them to put lots of lead in the air to make others keep their head down. The attacker chooses a target, draws a line from the attacker to the defender, then rolls their attack normally and marks down 2 turns of ammo instead of 1\. Record the result and add 2 to it: that’s the Saturation Fire Threshold. Anyone or anything which enters within one hex of the line of fire or the target during the round must beat the Saturation Threshold or take damage. Anyone within one hex of the line of fire, along with one hex around the defender, are considered Suppressed.
 
@@ -961,7 +961,7 @@ If the suppressed character makes an offensive action, they make an armor test a
 
 Attackers can split their fire towards a maximum of 3 targets, however this will divide the threshold by how many targets there are. If damage is taken, or they are interrupted by items such as a flashbang, suppression is stopped. 
 
-### **Extreme Long Range Shooting**
+### **`Extreme Long Range Shooting`**
 
 When shooting from extreme long range and from 'out of map' (As in you are firing from an adjacent hex over as a sniper) you have much more factors to consider when shooting. Humidity, Elevation, Travel Time, and even the spin of the earth via the coriolis effect can change the impact point of your shot at those ranges. As such, before firing from EELR and out of Hex, you need to make a navigate test to determine how well your character has accounted for these factors before the shot and how they will affect it.
 
@@ -970,7 +970,7 @@ When shooting from extreme long range and from 'out of map' (As in you are firin
 \>4-5 \[+0\] is accurately accounting for factors and leads to no maluses  
 \>6+ \[+1\] is spot on and extremely accurate with your calculations, \+1 bonus. 
 
-### **Combat Modifiers**
+### **`Combat Modifiers`**
 
 The following modifiers commonly apply to an attacker’s attempt to hit or affect a target, but it is not an exhaustive list. Special circumstances might call for special modifiers. Don’t forget possible movement, wounds or other modifiers. An example of modifiers are listed below:
 
@@ -984,7 +984,7 @@ The following modifiers commonly apply to an attacker’s attempt to hit or affe
 | Concussed | \-1 | 0 | Concussion, winded. |
 | Pinged | \+1 | 0 | Digitally marked via drone, marked to friendlies |
 
-# **Close Combat** 
+# **`Close Combat`** 
 
 To affect a wary target, the attacker must defeat the defender in opposed tests. The attacker uses their skill depending on what they are using (Melee or CQC). The defender either Blocks (uses Body), Parries (uses matching skill), or Dodges (Uses Athletics). Attackers should add the appropriate modifiers to their roll depending upon environmental and other circumstances. 
 
@@ -994,19 +994,19 @@ Attacking unwary targets requires the attacker to pass a standard (not opposed) 
 
 To attack an inanimate object requires a skill test with a Threshold equal to 1 plus any applicable modifier. This assumes that the target is man-sized or larger; if not, refer to the Aiming rule. Inanimate objects don't get to make any actions.
 
-### **Disengaging**
+### **`Disengaging`**
 
 When someone attempts to disengage from CQC, The opponent is entitled to a successful grapple test where the character disengaging is the defender. If the attacker succeeds, they are given a punish, if the defender succeeds, they are able to move freely. If they have one CQC Action remaining after leaving, they will still have their standard action and movement, but no bonus action. If they don't have any CQC actions remaining, they exit CQC with only a bonus action and their movement. Disengaging from CQC is considered a CQC action.
 
-### **Punishes**
+### **`Punishes`**
 
 Punishing allows the Defender to immediately return an attack and end the attacker's turn. This attack has a \-1 to the defender's check and isn't counted in the 2 standard CQC Actions a character would have in a turn. 
 
-### **Focusing**
+### **`Focusing`**
 
 Focusing allows the Attacker and Defender to reduce their dice for a normal bonus to your test when in CQC, abiding by the same rules as focusing for non-combat tests.
 
-### **Grappling**
+### **`Grappling`**
 
 To Grapple an opponent both characters make an opposed action test using their CQC skill.. If the attacker wins, the attacker has the defender in a grapple to varying degrees of control and can make an extra action.
 
@@ -1019,12 +1019,12 @@ When grappled, defenders have a \-1 to all defending for that turn until let go.
 
 If a character moves within 2 hexes of another character not in CQC with a separate character, they are entitled to attempt to grapple them as a bonus action. However, you move to their position immediately and it can drag you out of cover. Upon MOS of 2+, you can drag them towards you instead. 
 
-### **Disarming**
+### **`Disarming`**
 
 Attacker CQC/Melee vs Defender Alertness. The attacker must have at least 2 MoS to succeed.  
 If the defender succeeds, nothing happens. If the attacker succeeds, the weapon is knocked out of the defender's hands. If using CQC, the weapon is now in the attackers hands 
 
-### **Tripping**
+### **`Tripping`**
 
 Opposed roll, Attacker CQC vs Defender Notice and Acrobatics.
 
@@ -1033,14 +1033,14 @@ The Defenders rolls notice first, if it succeeds against the attack, then the de
 MOS of 1 applies a \-1 to defender's next action or check (Off Stance)  
 MOS of 2+ knocks the opponent down (prone). 
 
-### **Shoving**
+### **`Shoving`**
 
 Opposed roll, Attacker CQC vs Defender Body to resist.  
 Shoves the defender up to 3+ body hexes away. If the Defender is knocked into wall/cover, they receive a \-1 malus on their next defending action. If the attack is from a full control shove, it’s an immediate knockdown.
 
 if MOS \>2 or in a grapple with full control, the opponent is knocked down (prone). 
 
-### **Recover**
+### **`Recover`**
 
 Recover allows the user to either restore temporary wounds, get up from being prone, or improve their defensive stance. 
 
@@ -1057,7 +1057,7 @@ To get up from being prone: Consumes one CQC action.
 
 To improve your defensive stance: Consume one CQC action, allowing the defender to improve your next defensive check by 1 dice. 
 
-### **Dodge**
+### **`Dodge`**
 
 Opposed roll, Defender Athletics vs Attacker roll. 
 
@@ -1065,7 +1065,7 @@ Dodging allows the defender to avoid a direct enemy attack, every dodge after th
 
 Converts all attacks to flesh wounds if MOF less than 3\. MOS of 2+ results in a defender punish. 
 
-### **Block**
+### **`Block`**
 
 Opposed roll, Defender Body roll vs Attacker action (melee, cqc, etc)  
 
@@ -1073,7 +1073,7 @@ Every block after the first will incur a compounding \-1 malus until you Recover
 
 Always reduces opponent MOS by 1\. Negates instant death even when failed, but causes Wound Overflow instead. 
 
-### **Parry**
+### **`Parry`**
 
 Opposed roll, Defender matching stat vs Attacker action (melee, cqc, etc)
 
@@ -1081,7 +1081,7 @@ Every Parry after the first will incur a compounding \-1 malus until you Recover
 
 Parrying requires an MOS of 2 to succeed, if it fails, the attack goes through with at least MOS of 1\. If successful, immediately ends the Attackers turn and results in a punish.
 
-# **Stealth**
+# **`Stealth`**
 
 Tests for detection are done by rolling an attacker’s Stealth against a threshold of 2+ the defender’s alertness. These tests can also be rolled with Disguise if using camouflage or holding still, like hiding in a bush or covering yourself in mud or snow to blend in with it. Lighting can also affect stealth, as poor lighting conditions is a \+1 to your roll, very poor lighting is \+2, and perfect darkness is \+3. Stance and cover also affects your stealth, as crawling and using cover can increase your bonus by \+1 each.
 
@@ -1109,7 +1109,7 @@ In this state, enemies make opposed notice tests against your stealth or disguis
 **\[Compromised\]**  
 When compromised, enemies are aware of the team and are calling in reinforcements to support. By this point stealth has gone out the window, and the team needs to fight through, or disengage. This is also where combat properly begins.
 
-# **Vehicle Combat**
+# **`Vehicle Combat`**
 
 At select points throughout a campaign, the party may come across encounters fighting against vehicles of various forms. These encounters will require players to use their resources and pick their equipment wisely as certain vehicle types have a limited set of weaknesses. Light armored vehicles like Jeeps and civilian cars may be damaged by sustained rifle fire, whereas heavy armor such as a tank may take multiple RPG rounds to bring down.
 
@@ -1141,7 +1141,7 @@ DWT: Deep Wound threshold
 SYS: System Shock  
 AOO: Area of occupation
 
-# **Ground Vehicles**
+# **`Ground Vehicles`**
 
 | Vehicle  | Stats | Armaments | Countermeasures |
 | :---- | :---- | :---- | :---- |
@@ -1150,7 +1150,7 @@ AOO: Area of occupation
 | Armored Vehicles | 3A \| 2B \| 2I \| 2S AT1 INS-DTH: 18 FWT: 6 DWT: 10 SYS: 7 AOO: 1 hex Occupants:  1x Driver 1x Gunner 4x Passenger Core Parts: 4x Wheels: AC1, Torso sized, Reduces movement by one range band each, 5HP 1x Engine: AC2, Torso sized, Disables movement, 20HP | Armaments vary from model to model but may include: Mounted LMG \[H-wep\]\[Kinetic\]\[Suppression\]RNG: \-2 C \| \+1 M \| \-1 ELR DMG: 5 PEN: 2 Mounted Recoilless Rifle \[H-wep\]\[Explosive\] RNG: \-3C \| \+1ELR PEN: 3  DMG: 8 AOE: 2 SHORAD Launcher \[H-Wep\]\[Explosive\] Only can target Airborne targets. Requires countermeasures to evade. DMG: 15PEN: 2 AOE: 3 | 1x Hopes and Prayers: Upon Vehicle destruction, every occupant makes a spirit test against a threshold of 7\. If they succeed, they survive miraculously without any wounds. ‘How’ is determined by the GM. |
 | Unarmored Cars/Trucks | 3A \| 1B \| 2I \| 1S AC1 INS-DTH: 18 FWT: 6 DWT: 10 SYS: 7 AOO: 1 hex Occupants:  1x Driver 1x Gunner 3x Passenger Core Parts: 4x Wheels: AC0, Torso sized, Reduces movement by one range band each, 5HP 1x Engine: AC1, Torso sized, Disables movement, 20HP | Armaments vary from model to model but may include: Mounted LMG \[H-wep\]\[Kinetic\]\[Suppression\]RNG: \-2 C \| \+1 M \| \-1 ELR DMG: 5 PEN: 2 Mounted Recoilless Rifle \[H-wep\]\[Explosive\] RNG: \-3C \| \+1ELR PEN: 3  DMG: 8 AOE: 2 SHORAD Launcher \[H-Wep\]\[Explosive\] Only can target Airborne targets. Requires countermeasures to evade. DMG: 15PEN: 2 AOE: 3 | 1x Hopes and Prayers: Upon Vehicle destruction, every occupant makes a spirit test against a threshold of 7\. If they succeed, they survive miraculously without any wounds. ‘How’ is determined by the GM. |
 
-# **Rotor Wing Combat**
+# **`Rotor Wing Combat`**
 
 Rotor Wing Aircraft are unique in that they are airborne instead of on the ground. As such- they have a unique mechanic to switch between **High Altitude** and **Low Altitude** during their movement. At both altitudes, they can ignore cover, tall cover, terrain, and anything else that can impede movement on the ground.
 
@@ -1164,7 +1164,7 @@ For rotor and fixed wing aircraft, a pilot or gunner’s weapons stats are inste
 \[M-Wep\]: Missiles and Rockets  
 \[H-Wep\]: Bombs and heavy munitions
 
-# **Rotor Wing Vehicles** 
+# **`Rotor Wing Vehicles`** 
 
 | Vehicle  | Stats | Armaments | Countermeasures |
 | :---- | :---- | :---- | :---- |
@@ -1172,20 +1172,20 @@ For rotor and fixed wing aircraft, a pilot or gunner’s weapons stats are inste
 | Transport Helicopter | 1A \| 6B \| 2I \| 4S AT1  INS-DTH: 30 FWT: 9 DWT: 16 SYS: 10 AOO: 2 hexes Occupants:  1x Pilot 2x Gunner 6x Passengers Core Parts: 1x Tail Rotor: Torso Sized, if still- causes death, 20 HP, AC2  | Rotary Minigun \[L-wep\]\[Kinetic\]\[Suppression\]RNG: \-2 C \| \+1 M \| \-1 ELR DMG: 5 PEN: 2 | 2x Flares and Chaff When deployed- redirects all incoming guided munitions away from the aircraft. Dispensers can be shot. (AC1, head sized target, removes one charge, 5HP). |
 | Scout Helicopter | 1A \| 3B \| 2I \| 2S AC2 INS-DTH: 20 FWT: 7 DWT: 12 SYS: 8 AOO: 2 hexes Occupants:  1x Pilot 1x Gunner Core Parts: 1x Tail Rotor: Torso Sized, if still- causes death, 20 HP 1x Ground Optics: Head sized, \-1 Dice Malus to all tests when destroyed, AC1 | Rotary Minigun \[L-wep\]\[Kinetic\]\[Suppression\]RNG: \-2 C \| \+1 M \| \-1 ELR DMG: 5 PEN: 2 Zuni Rocket Pods \[M-wep\]\[Explosive\] PEN: 3 DMG: 7 AOE: 1 Against infantry, abides by grenade rules. Against Ground Vehicles, abides by ranged rules. Against air vehicles, causes an opposed \[Notice\] test, and then an \[Acrobatics\] test to evade.  | 2x Flares and Chaff When deployed- redirects all incoming guided munitions away from the aircraft. Dispensers can be shot. (AC1, head sized target, removes one charge, 5HP). |
 
-# **Enemies/NPCs**
+# **`Enemies/NPCs`**
 
 Enemies, hostiles, or contacts are NPCs that oppose the players in some way. Whether that be either being in the way or actively hunting down player characters.
 
 Enemies are split into 5 ranks, each with their own characteristics to represent their level of training. These stats won't always match and be exactly what you face- but they are a rough outline of what each enemy rank can do. All NPCs and Enemies function off of the same rules as players.
 
-### **Grunt**
+### **`Grunt`**
 
 - Don't get access to gadgets  
 - Has access to a primary and grenades.  
 - General stat of 1  
 - 1/1/1/1 Attribute line
 
-### **Hardened**
+### **`Hardened`**
 
 Has access to a primary, a gadget, and grenades.
 
@@ -1194,14 +1194,14 @@ Has access to a primary, a gadget, and grenades.
 - General weapons of 2  
 - 1/1/2/2 Attribute line
 
-### **Veteran**
+### **`Veteran`**
 
 - General stat of 2  
 - CQC/Melee of 2  
 - General weapons of 2  
 - 2/2/2/2 Attribute line
 
-### **Elite**
+### **`Elite`**
 
 Has access to a primary, a gadget, secondary gadget, and grenades.
 
@@ -1212,7 +1212,7 @@ Has access to a primary, a gadget, secondary gadget, and grenades.
 - 3/2/3/3 Attribute line  
 - 1 E-Dice
 
-### **SOF**
+### **`SOF`**
 
 Has access to a primary, a gadget, secondary gadget, and grenades.
 
@@ -1223,13 +1223,13 @@ Has access to a primary, a gadget, secondary gadget, and grenades.
 - 3+/3+/3+/3+ Attribute line  
 - 2+ E-Dice
 
-# **CAS and Artillery**
+# **`CAS and Artillery`**
 
 When calling in CAS for aviation, the person requesting rolls their navigate skill on a curve that affects the aircraft's roll against a threshold of 3\. If you fail, the aircraft suffers a \-1 to their roll. When using a SOFLAM as a rifleman, success adds a \+1 to the roll, as well as making the strike occur immediately from aircraft no matter the success or failure. Helicopters are always immediate at the cost of being able to be shot at and marked on the map.
 
 When calling in Fire Support from Ground and Naval sources- the person requesting makes the same roll with the same effects. However, the munitions will always take one turn to arrive, and always arrive at the start of the requester's next turn due to the distance.
 
-## **Close Air Support**
+## **`Close Air Support`**
 
 Aircraft and Helicopters have a certain capacity for attacks that determines how many or each munition they have before they need to leave and re-arm. Re-arming is determined by how much runway they need, allowing them to either re-arm from dedicated airbases, forward strips, or FARPs (Specific to VTOL and Rotor Wing aircraft). Capturing one during Grand Operations allows you to sortie aircraft from that position- and can exponentially speed up the re-arm speed (in turns) as determined before a mission by the GM.
 
@@ -1259,13 +1259,13 @@ A3\|B1\|I2\|S4
 2x GBU-24 paveway III (30 Damage, 8 hex splash, 17 suppress, craters to 8 hexes)  
 2x AIM-9X/AAMRAAM C-5 (40 damage, Air only)
 
-## **Ground and Naval**
+## **`Ground and Naval`**
 
 Ground and naval works similarly- and as detailed always take one turn to arrive due to distance and travel time. Because of this however- these sources also have some of the more powerful munitions. Including cruise missiles, artillery barrages, and more that deal absurd amounts of damage and can decimate chunks of maps. As well as also not being able to be shot down, or needing to be re-armed.
 
 There are some exceptions to the one turn delay however. In all cases the stats and mechanics of the fire support will be detailed by the GM in advance.
 
-# **Equipment and Loadouts**
+# **`Equipment and Loadouts`**
 
 **Equipment**
 
@@ -1282,7 +1282,7 @@ A character is only as good as what they carry into the mission, and everything 
 | AFAK | 1x | An AFAK that heals deep wounds, and 2 times the amount of flesh wounds per wound healed. |
 | Gear | 4 | Headgear, Vest, Gloves and Equipment. One piece per slot |
 
-# **Armor**
+# **`Armor`**
 
 The human body is a fragile thing, one bullet in the right place can do enough damage to maim someone for life. Which is why armor is always important.
 
@@ -1299,19 +1299,19 @@ What level of armor also affects how encumbered you are as a person, where:
 
 You can always choose to strip yourself of armor if need be. However, you will always reduce to AC0 when you strip, and then return to your earlier armor class when you re-armor. These are both counted as a \[Deploy\] action.
 
-# **Weapons**
+# **`Weapons`**
 
 As a member of a premier PMC with leading military R\&D, characters get access to a wide range of weapons to use against their many foes. Weapons in Calamari are divided across weapon classes, each weapon class has a universal statistic associated with it allowing players to select whatever weapon of their choosing that fits into that weapon class and simply copy the stats. Within those classes are weapon families that can alter the specific stats or functions of a weapon. Family costs are added onto the base weapon’s costs when purchased.
 
 Weapon stats are formatted where **PEN** is a weapon’s penetration value, **DMG** is the base damage a weapon will do to targets before modifiers and MOS, **RSV** is the total turns of ammo a weapon has, and **CAP** is how many turns are in a magazine.
 
-## **Ammo**
+## **`Ammo`**
 
 Ammo is handled in turns of ammunition- where the total reserve ammo is how many turns of ammo you have for that weapon in total, and the turns per magazine are the amount of turns you can fire until empty. When firing, mark a turn of ammunition spent from your magazine and your total reserves, and keep track of how many you have left in the magazine. 
 
 Reloading allows you to restock the turns of ammo in your magazine. When you reload, reset the turns of ammo in your weapon’s magazine to its capacity. Reloading from empty applies a \-1 to all actions that turn, while reloading with ammo left in the magazine will apply a \-1 malus to your shooting test. If you run out of ammo in your magazine- you cannot make a shooting action with that weapon.
 
-## **Penetration**
+## **`Penetration`**
 
 Penetration values are weapon stats that help determine just how much a gun can punch through. For the sake of gameplay, Body armor can tank most rounds within ‘reason’ and are equivalent to Level IV. Someone is obviously not surviving being hit by a tank round or a .50 BMG to the chest very easily.
 
@@ -1329,9 +1329,9 @@ Penetration Values are as follows:
 **PEN 3**: Penetrates hard walls and up to thick-well reinforced materials and vehicle armor.  
 **PEN 4**: Penetrates everything up to structures, consecutive walls, and terrain.
 
-## **Light Weapons**
+## **`Light Weapons`**
 
-### **Light Pistols**
+### **`Light Pistols`**
 
 \[ \$1200 \]  
 \[Light Weapons\]\[CQC\]  
@@ -1341,7 +1341,7 @@ Range modifier: \+2 C \| \-2 L \| \-3 ELR
 
 *“Light Pistols are handguns shooting conventional pistol calibers such as 9x19 Parabellum and below Though light on damage they make up for this with decent-sized magazines and general reliability at short to medium distances”*
 
-#### Families
+#### `Families`
 
 **Wonder-9** // \+ \$200  
 Gain \[Spray\]  
@@ -1350,7 +1350,7 @@ Gain a \+1 to disguise tests, uses subsonic ammo
 **Power-10** // \+ \$400  
 Limb shots apply \[Crippled\] to targets if hit in the leg.
 
-### **Heavy Pistols**
+### **`Heavy Pistols`**
 
 \[ \$1500 \]  
 \[Light Weapons\]\[Precision\]  
@@ -1360,7 +1360,7 @@ Range modifier: \+1C \| \+1 M \| \-1 L \| \-2 ELR
 
 *“Heavy Pistols are handguns and revolvers shooting heavier calibers such as .44 Magnum, .357 Magnum, .50 AE as well as including .45 ACP and .40 S\&W. These weapons trade large magazine sizes and accuracy at longer distances for heavy damage.”*
 
-#### Families
+#### `Families`
 
 **Hand-cannons** // \+ \$500  
 Increases damage and penetration by 1\. You only have one cylinder with 3 turns of ammo (-1 RSV, \+1 CAP).  
@@ -1369,7 +1369,7 @@ Alters rounds to be subsonic, retains damage.
 **Magnums** // \+ \$200  
 Gain \[Burst\]
 
-### **Sub-Machine Guns**
+### **`Sub-Machine Guns`**
 
 \[ \$2000 \]  
 \[Light Weapons\]\[Spray\]  
@@ -1379,7 +1379,7 @@ Range modifier: \+2 C \| \-1 L \| \-2 ELR
 
 *“Submachine Guns are compact weapons shooting conventional pistol calibers such as 9x19, .45 ACP, and 10mm at high rates of fire. These weapons come with the ability to Spray which allows them to saturate targets in their cone of fire. Machine pistols can be used in the secondary slot, but the total ammo is halved.”*
 
-#### Families
+#### `Families`
 
 **Machine Pistols** // \+ \$400  
 Only Equippable as a secondary, lose a magazine and a turn of ammo per mag.  
@@ -1388,7 +1388,7 @@ Gain \+1 to damage, uses Subsonic ammo. Replace \[Spray\] with \[Burst\].
 **Light SMGs** // \+ \$100  
 Gain an extra turn per magazine,  Gain \+1 to disguise checks and \+1 bonus to Stealth tests as it's easier to conceal.
 
-### **Carbines**
+### **`Carbines`**
 
 \[ \$2600 \]  
 \[Light Weapons\]\[Spray\]  
@@ -1398,7 +1398,7 @@ Range modifier: \+1 M \| \-1L \| \-2 ELR
 
 *“Carbines and PDWs are the stepping stone from SMG to Assault Rifle, covering weapons that fire intermediate cartridges like 5.56x45, 4.6x30, and 5.7x28. A bit more wieldy than the SMG, the carbine is much more tuned to medium-range engagements and cannot burst like their AR cousins.”*
 
-#### Families
+#### `Families`
 
 **PDWs** // \+ \$400  
 Increases wound threshold division by 1 for center mass. Increase Penetration by 1  
@@ -1407,9 +1407,9 @@ Gain a \+1 bonus to Disguise tests in social stealth
 **Service Carbines** // \+ \$200  
 Increase Damage by 1, Replace \[Spray\] with \[Burst\]
 
-## **Medium Weapons**
+## **`Medium Weapons`**
 
-### **Assault Rifles**
+### **`Assault Rifles`**
 
 \[ \$3500 \]  
 \[Medium Weapons\]\[Burst\]  
@@ -1419,7 +1419,7 @@ Range modifier: \-1 C \| \+1 M \| \-1 ELR
 
 *“Assault Rifles are the big brothers to the carbines, covering weapons that fire intermediate cartridges like 5.56x45, 5.45x39, and 7.62x39. The true middle ground when it comes to weapons, they dominate mid-range engagements but take a hit in CQB. These weapons come with the ability to Burst Fire, enabling them to fire a tight burst towards a single opponent for more damage, at the expense of less dice.”*
 
-#### Sub Classes:
+#### `Sub Classes:`
 
 **Kalashnikovs** // \+ \$200  
 Cannot jam. Reloading never applies a malus, even from empty. Shooting tests ignore the first \-1 of wound malus.  
@@ -1430,7 +1430,7 @@ Gain a \+1 bonus when in Close range of the target.
 **E-Bolt** // \+ \$30,000  
 You can Overclock your rifle to gain a \+1 to penetration and \+2 to damage for one turn during an encounter. After an overclock, results below 5 will automatically jam for the next two turns.
 
-### **Marksman Rifles**
+### **`Marksman Rifles`**
 
 \[ \$4300 \]  
 \[Medium Weapons\]\[Burst\]\[Precision\]  
@@ -1440,7 +1440,7 @@ Range modifier: \-1 C \| \+1 L \| \-1 ELR
 
 *“Marksman rifles are hard-hitting semi-automatic rifles chambered in heavier-hitting calibers such as 7.62x51, 7.62x54, and 6.8x51. Capped with a reduced magazine size and suffering in CQC, these weapons make up for this with their high damage and ranged performance. These weapons come with the ability to Burst Fire, enabling them to fire a tight burst towards a single opponent for more damage, at the expense of less dice.”*
 
-#### Families
+#### `Families`
 
 **Battle Rifles** // \+ \$100  
 Each magazine has an extra turn of ammo  
@@ -1449,7 +1449,7 @@ Aiming for limbs doesn't remove a dice. Has a cooldown of two turns.
 **Next Generation** // \+ \$300  
 Carry 1 extra magazine, \+1 when firing from ELR. Does not apply to EELR.
 
-### **Sniper Rifles**
+### **`Sniper Rifles`**
 
 \[ \$5100 \]  
 \[Medium Weapons\]\[Sharpshooter\]\[Precision\]  
@@ -1459,7 +1459,7 @@ Range modifier: \-2 C \| \+1 L \| \+2 ELR
 
 *“Undisputed champions of long-range engagements, sniper rifles are a go-to choice for marksmen. Chambered from anything between 7.62x51 AP, 338 Lapua, and .300 Norma these weapons are perfect for dropping individual targets long before they know what hit them, made all the better with their armour-penetrating rounds that can hit targets behind soft walls and cover. The major downside however is drawbacks for trying to use them in CQC and their low ammo count. Make each shot count.”*
 
-#### Families
+#### `Families`
 
 **Endurance Rifles** // \+ \$200  
 Each magazine has an extra turn of ammo (CAP \+1), Gain an extra magazine (+CAP Turns).  
@@ -1470,7 +1470,7 @@ Each magazine has an extra turn of ammo (CAP \+1), Gain an extra magazine (+CAP 
 **E-Bolt** // \+ \$30,000  
 Spend a turn charging your rifle to negate navigate tests in exchange for a flat \+2 bonus. Aim bonuses do not count. Charged rounds have \+1 penetration.
 
-### **Shotguns**
+### **`Shotguns`**
 
 \[ \$3000 \]  
 \[Medium Weapons\]  
@@ -1480,7 +1480,7 @@ Range modifier: \+2 C \| \-1 M \| \-3 L \| \-4 ELR
 
 *“Shotguns are the kings of close quarters, chambered in a variety of 12 gauge shells, and occasionally in 8 gauge, they will annihilate anything foolish enough to stand less than 10 meters in front of them. This high damage potential does come with the caveat of a massive damage drop-off over long distances. These weapons can also be used as makeshift breaching devices and have destructive abilities against soft walls.”*
 
-#### Families
+#### `Families`
 
 **Pump-Action** // \+ \$300  
 As a bonus action, you can load a slug round that has a custom range band of \-1 C \| \+1 L \| \-2 ELR. When firing- still mark a turn of ammo.  
@@ -1489,9 +1489,9 @@ Firing at a soft wall can turn it into cover. Can be used as a breaching tool fo
 **Automatic** // \+ \$200  
 Firing at a soft wall can turn it into either cover or remove it entirely. Gains the ability to \[Spray\].
 
-## **Heavy Weapons**
+## **`Heavy Weapons`**
 
-### **Machine Guns**
+### **`Machine Guns`**
 
 \[ \$4800 \]  
 \[Heavy Weapons\]\[Fire Support\]\[Suppression\]  
@@ -1501,7 +1501,7 @@ Range modifier: \+1 BP \| \+1 M \| \-1 L \| \-1 ELR
 
 *“Lead spitting machines of the battlefield, machine guns are chambered in a mixture of intermediate and heavier hitting calibers ranging from 5.56,5.8x42, 7.62x51, 6.8x51, and 7.62x39. Despite this mix of calibers, their main purpose isn’t to inflict pinpoint precision damage but to instead shatter the will and the cover of anyone in front of their field of fire. Comes with the ability to suppress and pin down targets.”*
 
-#### Families
+#### `Families`
 
 **LSW** // \+ \$200  
 Reduce your magazine capacity to 3 turns (CAP: 3), you now have 3 magazines of ammunition in total. (RSV: 3\*CAP). Gain \[Burst\].  
@@ -1510,17 +1510,17 @@ Gain \[Spray\].
 **MMG** // \+ \$300  
 Increase damage by 1\. When in close range of the target, add a malus of \-2 to your shooting test.
 
-## **Throwables**
+## **`Throwables`**
 
-Handy little tools in a pinch, throwables come in a variety of shapes and sizes with each one designed to carry out a specific task. These tasks range from stealth assassination, infantry removal, concealment, disorientation and anti-armour.
+Handy little tools in a pinch, throwables come in a variety of shapes and sizes with each one designed to carry out a specific task. These tasks range from stealth assassination, infantry removal, concealment, disorientation and anti-armour. Or in some cases, just take the space of grenades too.
 
 When most grenades are thrown in combat, it prompts an opposed test of the attacker's \[Throw\] against a defender's choice of action depending on the grenade. When out of combat, it requires an \[Alertness\] check to react in time, and then roll for their defensive action.
 
 Grenades can be thrown to medium range without issues, but at long range take a \-1 malus and cannot be thrown further.
 
-Grenade AOEs are measured as the hexes away from the location the grenade lands When determining if a grenade would affect a target, first determine if the target is within the AOE, then if there is a piece of cover that would be able to block it per LOS rules, if the surface can’t block it- they will be affected by the explosive, otherwise they’re unaffected.. Explosive munitions will destroy Cover, Tall Cover, Soft Walls and some vehicles depending on what it is.
+Grenade AOEs are measured as the hexes away from the location the grenade lands When determining if a grenade would affect a target, first determine if the target is within the AOE, then if there is a piece of cover that would be able to block it per LOS rules, if the surface can’t block it- they will be affected by the explosive, otherwise they’re unaffected. Explosive munitions will destroy Cover, Tall Cover, Soft Walls and some vehicles depending on what it is.
 
-### **Frag Grenades**
+### **`Frag Grenades`**
 
 \[ \$3000 \]  
 \[Throw\]\[Explosive\]  
@@ -1529,7 +1529,7 @@ When thrown in combat, prompts \[Throw\] vs \[Armor\] to brace or \[Acrobatics\]
 
 *“A bog standard high explosive fragmentation grenade. Light, easy to carry, easier to throw. Useful for many applications.”*
 
-### **Flashbangs**
+### **`Flashbangs`**
 
 \[ \$2000 \]  
 \[Throw\]\[Interrupt\]  
@@ -1538,7 +1538,7 @@ When thrown in combat, prompts \[Throw\] vs \[Spirit\] to withstand or \[Acrobat
 
 *“The power of chemistry, in the palm of your hand. Useful in dissuading people from choosing to shoot back, or to create an opening and interrupt them.”*
 
-### **Smoke**
+### **`Smoke`**
 
 \[ \$1900 \]  
 \[Throw\]\[Obscure\]  
@@ -1548,7 +1548,7 @@ Applies very dimly lit \[-2\] to the area and areas behind it when attempting to
 
 *“Creates a plume of smoke around a designated location. Perfect for slipping away from enemies, or covering an advance.”*
 
-### **Throwing Knives**
+### **`Throwing Knives`**
 
 \[ \$2500 \]  
 \[Throw\]\[Stealth\]  
@@ -1557,30 +1557,38 @@ When thrown in combat, prompts \[Throw\] vs \[Acrobatics\]. Makes no noise, and 
 
 *“Knife to meet you.”*
 
+### **`Coagulative Stimulant`**
+
+\[ \$2500 \]  
+\[Medical\]  
+When applied, negate your wound modifier on tests for 2 turns.
+
+*“Stimming\!”*
+
 ## 
 
-# **Gadgets**
+# **`Gadgets`**
 
 Where weapons are your main means of fighting an enemy, gadgets are class specific equipment to help turn the tide of a fight in your favor. From spotting targets to blowing open doorways for new angles, gadgets span all sorts of uses.
 
-# **Rifleman** 
+# **`Rifleman`** 
 
-## **Secondary Gadget**
+## **`Secondary Gadget`**
 
-### **SOFLAM**
+### **`SOFLAM`**
 
 \[Datalink\]\[Mark\]\[Designate\]\[Deploy\]  
 Using a \[Deploy\] action, the user can \[Mark\] a target or \[Designate\] them. Provides a \+1 CAS and Artillery tests when used to call in fire.
 
 *“Equipped with a laser designator, laser mic, rangefinder, and an integrated datalink module to stream information directly to CAS and Indirect Fire systems, the SOFLAM allows Riflemen to observe, designate, and destroy targets with fast air or artillery.”*
 
-## **Underslung/Underbarrel Grenade Launcher**
+## **`Underslung/Underbarrel Grenade Launcher`**
 
 With pure high explosive deadliness, Grenade Launchers are the best response to an entrenched group of enemies. With high damage but low penetration, these weapons rely on their operator to use them wisely. 
 
 Underslung and Underbarrel grenade launchers get 4 total rounds, and players can choose a mix of grenade types to fill those 4 slots. When firing a grenade launcher, even if underbarrel, it will always use the stats of the launcher itself.
 
-### **UGL/UBGL/Grenade Launcher**
+### **`UGL/UBGL/Grenade Launcher`**
 
 \[\$6500\]  
 \[M-Wep\] \[Shoot\]  
@@ -1589,14 +1597,14 @@ Pen: 1
 Ammo: 4  
 Capacity: 1 
 
-### **40mm HE Grenade**
+### **`40mm HE Grenade`**
 
 \[\$0\]  
 \[Explosive\]  
 7 DMG  
 M-Weapons attacker test vs Acrobatics or Armor defender test. 1 hex AOE.
 
-### **40mm SMK Grenade**
+### **`40mm SMK Grenade`**
 
 \[\$2300\]  
 \[Obscure\]  
@@ -1604,13 +1612,13 @@ No DMG
 Applies ‘very dimly lit’ (-2 attack to/through smoke) with a 3 hex AOE.  
 Pings from visual sources such as cameras are erased if obscured by smoke.
 
-### **40mm Star Grenade**
+### **`40mm Star Grenade`**
 
 \[\$3100\]   
 \[Interrupt\]  
 Applies very harshly lit (-2) towards a target. Interrupts actions.
 
-### **40mm Snapshot Grenade**
+### **`40mm Snapshot Grenade`**
 
 \[\$3700\]   
 \[Ping\]  
@@ -1618,18 +1626,18 @@ Causes a stealth or disguise test, using the lower, against any contact within L
 Lasts for 1 turn.  
 Upon fumble, no pings.
 
-### **40mm LBV HE Grenade**
+### **`40mm LBV HE Grenade`**
 
 \[\$4500\] \[Explosive\]  
 7 DMG.  
 M-Weapons attacker test vs Acrobatics or Armor defender test.  
 Able to be bounced off walls. When shot at a wall, it can only go to a maximum of 8 hexes from the hex where it bounced. roll a d7 for the exact hex the 40mm lands on in a 1 hex radius of the target, starting clockwise at the top right most hex as a result of 1, and exactly where it was aimed on 7\.
 
-## **Precision Munition Grenade Launcher**
+## **`Precision Munition Grenade Launcher`**
 
 The PMGL or precision munition grenade launchers, are a more precise alternative to the UGL. The PMGL goes all in on killing power with programmable airburst munitions which exchange demolition power for the ability to not allow enemies to brace or use their armor against the grenades. You can designate a target to airburst using a deploy action.
 
-### **X-50 PMGL**
+### **`X-50 PMGL`**
 
 \[\$17000\]   
 \[H-Wep\]\[Shoot\]\[Deploy\]  
@@ -1639,11 +1647,11 @@ PEN: 1 \| DMG: 8
 M-Weapons attacker test vs Acrobatics defender test.  
 Uses programmable, airburst munitions. Can use a \[Deploy\] bonus action to range and then fire. Also can be fired without using a \[Deploy\] as a direct impact HE round but reduces damage by 1 and allows the defender to use armor and cover with their defender test.
 
-## **Underbarrel/Underslung Shotguns**
+## **`Underbarrel/Underslung Shotguns`**
 
 For close quarters violence in a pinch, underbarrel/underslung shotguns pack a deadly punch at close range where an assault rifle or DMR may be too cumbersome to use. These shotguns are compact packages though, and have a limited range and ammo count because of it.
 
-### **SkeletonKey MSS**
+### **`SkeletonKey MSS`**
 
 \[\$4300\]  
 \[M-wep\]\[Breach\]\[Deploy\]  
@@ -1652,11 +1660,11 @@ PEN: 1 \| DMG: 6
 CAP: 3  
 Can be used as a breaching tool against doors as a Deploy action.
 
-# **Raider**
+# **`Raider`**
 
-## **Secondary Gadget**
+## **`Secondary Gadget`**
 
-### **Halligan Bar**
+### **`Halligan Bar`**
 
 \[Breach\]\[Deploy\]  
 Athletics Test  
@@ -1665,11 +1673,11 @@ Makes minimal noise, however it breaks the door.
 
 *“A pick on one side, a blade on the other, and a pry-hook at the bottom allows users to quickly open anything they fancy. ‘Almost’ anything.”*
 
-## **Breaching Tools**
+## **`Breaching Tools`**
 
 Making an entry is always the hard part, why not make it big and destructive? Breaching tools are exclusive to the Raider class and are the main way of blowing through walls, doors, and more. You won't always have an easy way through an area, but you can always make one yourself.
 
-### **Breach Pen**
+### **`Breach Pen`**
 
 \[\$1500\]  
 \[Breach\]\[Deploy\]  
@@ -1679,7 +1687,7 @@ Makes no noise. Provides a bright light that can attract attention.
 
 *“A concoction of metal oxide, metal powders, and god knows what else that superheats to over 2,000 degrees celsius and burns through almost everything. Steel, Concrete, or locks. All in the form of a stick.”*
 
-### **Breaching Charge**
+### **`Breaching Charge`**
 
 \[\$1700\]  
 \[Breach\]\[Deploy\]\[Explosive\]  
@@ -1689,7 +1697,7 @@ Causes a loud explosion, Gives guaranteed initiative to the team upon entry.
 
 *“'clack clack' \- BOOM ♪♫I'm coming down on the stereo, put me on the radio-♪♬”*
 
-### **Quickie Saw**
+### **`Quickie Saw`**
 
 \[\$2000\]  
 \[Breach\]\[H-wep\]\[Deploy\]  
@@ -1700,7 +1708,7 @@ Can be used as a melee weapon with a \-2 Dice Malus. Will cause a defensive inti
 *“vRRRRRrrrrrrRRRRRRRRRRRrrrrRRRRRRRRRRR EEEEEEEEEEEEeeeeeeeeEEEEEEEEEEE- Clang.*  
 *Door open.”*
 
-### **Thermite Charge**
+### **`Thermite Charge`**
 
 \[\$5000\]  
 \[Breach\]\[Explosive\]  
@@ -1710,11 +1718,11 @@ Causes a loud explosion, Gives guaranteed initiative to the team upon entry.
 
 *“The breach pen's bigger brother, now with genetics of the breaching charge. A really big fucking hole. Coming right up.”*
 
-## **Special Grenades**
+## **`Special Grenades`**
 
 Even with the tools to open a fight with a bang or get into an advantageous position before the fight goes off, Raiders still have equipment to help turn the tide of battle during the fight itself with a few non-lethal grenade options. 
 
-### **Snapshot Grenades**
+### **`Snapshot Grenades`**
 
 \[\$7000\]  
 \[Throw\]\[Ping\]  
@@ -1724,7 +1732,7 @@ When thrown in combat, prompts \[Throw\] vs \[Stealth\] or \[Disguise\] against 
 
 *“You throw them into an area or room, everyone gets pinged. Follow ups vary on user execution.”*
 
-### **9-bangs**
+### **`9-bangs`**
 
 \[\$3600\]  
 \[Throw\]\[Interrupt\]\[Stun\]  
@@ -1735,11 +1743,11 @@ Applies \-2 malus on all afflicted targets within the AOE. Interrupts readied, a
 
 *“For when compliance wasn't a request. Channels the power of chemistry to dissuade targets from considering shooting back. And also blinds them. And gives them hearing problems.”*
 
-## **Stealth Equipment**
+## **`Stealth Equipment`**
 
 Sometimes, the quiet option is the best option. Raiders have equipment fine tuned to reduce their signature across all spectrums: Audio, visual, and even thermal occasionally. However, that's not to say that the equipment has its uses in combat. From pocket EMPs to erasing your digital signature, most gadgets offer a way out of a sticky situation. 
 
-### **Portable EMP**
+### **`Portable EMP`**
 
 \[\$5000\]  
 \[EMP\]\[Deploy\]  
@@ -1751,7 +1759,7 @@ Requires 2 turns of rapid movement (sprinting or more) or 4 turns of normal move
 
 *“The initial model was made in a cave with scraps and with CMF shielding- sometimes just recharged the devices that it hit. But- now with a touch from Gold Coast- it consistently disables everything around it.”*
 
-### **STALKER Digital Presence Reducer**
+### **`STALKER Digital Presence Reducer`**
 
 \[\$12000\]  
 \[Stealth\]\[Deploy\]  
@@ -1761,7 +1769,7 @@ Requires 2 turns of rapid movement (sprinting or more) or 4 turns of normal move
 
 *“Erases the user from all cameras and drones while in use by looping an image without them in it. Reduces ambient noise with an active noise control unit.”*
 
-### **OCTO Optical Camouflage**
+### **`OCTO Optical Camouflage`**
 
 \[\$25000\]  
 \[Stealth\]\[Disguise\]\[Deploy\]  
@@ -1775,21 +1783,21 @@ Requires 2 turns of rapid movement (sprinting or more) or 4 turns of normal move
 
 *“Renders the user invisible via an advanced particle refraction display simulating the light flowing around them. Makes their silhouette just a shimmer, and almost invisible in low light conditions.”*
 
-# **Combat Engineer**
+# **`Combat Engineer`**
 
-## **Secondary Gadget**
+## **`Secondary Gadget`**
 
-### **Extra Rounds**
+### **`Extra Rounds`**
 
 2x to rocket reserve capacity.
 
 *“Combat engineers pack more ammo for their AT rockets. Allowing them to carry double the normal amount.”*
 
-## **Anti-Tank Launchers**
+## **`Anti-Tank Launchers`**
 
 The main tool for taking out buildings and armored vehicles, Rocket Launchers are heavy hitters that take a good bit of setup for the maximum amount of damage and a limited amount of ammo. Completely unusable in CQB, the Rocket Launcher favors long sight lines for neutralizing or disabling vehicles in single, devastating blows. With limited ammo-carrying capabilities, each shot with a rocket launcher must count if the user wants to ensure the destruction of their target.
 
-### **Unguided Launcher**
+### **`Unguided Launcher`**
 
 \[\$10000\]  
 \[H-Wep\]\[Deploy\]\[Shoot\]  
@@ -1801,7 +1809,7 @@ Against infantry, abides by grenade rules. Against Ground Vehicles, abides by ra
 
 *“CLEAR BACKBLAST-”*
 
-### **Wire-Guided Rocket Launcher**
+### **`Wire-Guided Rocket Launcher`**
 
 \[\$17000\]  
 \[H-Wep\]\[Deploy\]\[Shoot\]  
@@ -1815,7 +1823,7 @@ Against infantry, abides by grenade rules. Against vehicles, Opposed \[Notice\] 
 
 *“The FCS is built into the launcher itself, and allows the missile to be guided in by the user by aiming it at a target. Just don't flinch while using it.”*
 
-### **Guided Rocket Launcher**
+### **`Guided Rocket Launcher`**
 
 \[\$19000\]  
 \[H-Wep\]\[Datalink\]\[Deploy\]\[Shoot\]  
@@ -1826,11 +1834,11 @@ Guaranteed hit if the target is within LOS or \[Pinged\], no countermeasures are
 
 *“Top attack, PLOS, and others. Guided rocket launchers are able to be much better controlled for the expense of being a bit slower and much more expensive. However, they hit harder, and will take out most vehicles easily.”*
 
-## **Anti Material Rifles**
+## **`Anti Material Rifles`**
 
 Hard cover, soft cover, no cover, the anti-material rifle can punch through all of them. Utilizing a multitude of large calibers fired out of even larger rifles, the anti-material rifle is designed to eliminate enemies from behind cover as well as to take out armored vehicles. In the most extreme cases, they can also be used to take out heavy armor. They require users to use a turn action to ‘set up’ with a bipod or mounting before firing unless the user wants to fire with a \-1 malus.
 
-### **Anti-Material Rifle**
+### **`Anti-Material Rifle`**
 
 \[\$8000\]  
 \[H-Wep\]\[Deploy\]  
@@ -1842,7 +1850,7 @@ Damage to AT1+ vehicles will cause wound overflow unless targeting individual pa
 
 *“From the classics of the AW-50 and M107 Barret to modern options such as the Gepard GM6 Lynx, Anti Material rifles come in all shapes and sizes but offer the same capability: big bullet, big penetration, big damage. Anti Material rifles can penetrate heavy armor and disable dedicated vehicle systems permanently. Such as APS, tracks, or engines. On lighter vehicles, they can punch through the armor, killing passengers or gunners."*
 
-### **Semenov HVAM Railgun**
+### **`Semenov HVAM Railgun`**
 
 \[\$35000\]  
 \[H-Wep\]\[Deploy\]  
@@ -1854,18 +1862,18 @@ Will cause characters within the room it's fired in or one hex from the round pa
 
 *“Advanced, experimental Railgun designed by Gold Coast. Utilizes electromagnetics to accelerate a 14.5 Anti-Material round from 0 to Mach 3 in under a second. Gold Coast is not liable for hearing damage caused by extensive use.”*
 
-# **Technical Engineer**
+# **`Technical Engineer`**
 
-## **Secondary Gadget**
+## **`Secondary Gadget`**
 
-### **Repair Tool**
+### **`Repair Tool`**
 
 \[Repair\]  
 Vehicle equivalent of an AFAK, uses a tinker roll to fix vehicle critical damage and minor damage. Can be used to damage or sabotage enemy vehicles or infrastructure. Unlimited uses. Can also do the opposite. When repairing, make a Tinker test to determine the amount of damage repaired. Prioritizes Critical Damage first, and then fixes minor damage. Vehicle crews 'relax' when their vehicles are being repaired. For parts with HP and drones, multiply the result by 2 for how much damage is repaired.
 
 *“Wrenches, Impact Drills, Blowtorches and more. Repair tools let Technical Engineers fix up drones and vehicles, or more creatively seal off doors and destroy enemy infrastructure.”*
 
-## **Fire Hornet Autonomous Aerial Drone**
+## **`Fire Hornet Autonomous Aerial Drone`**
 
 Developed as a spin off to larger reconnaissance quadcopters, Fire Hornets are designed to be utilised as highly mobile and hard to hit mobile weapons platforms used to flank and force enemies out of cover with a gimbal mounted weapon on its underside. Curiously they also squawk like magpies.  
 
@@ -1873,7 +1881,7 @@ Each drone has a ‘General’ stat which is any unlisted stat affected by their
 
 Airborne drones can be at two different altitudes. When at High Altitude, they are able to have elevation overmatch on all targets in an area and ignore terrain, but cannot enter buildings. When at Low Alt they are able to enter into buildings and smaller spaces, but also have to abide by terrain rules.
 
-### **XMQ-16 Fire Hornet**
+### **`XMQ-16 Fire Hornet`**
 
 \[\$20000\]  
 \[Airborne\]\[Repairable\]\[Deploy\]\[Datalink\]   
@@ -1887,7 +1895,7 @@ Airborne drones can be at two different altitudes. When at High Altitude, they a
 
 *“Taking the concept of the RQ-16 T-HAWK and MQ-8 Fire Scout, the Fire Hornet combines the concepts into a smaller, quadcopter platform. Equipped with a gun gimbal and BUDDI Spotting software, the Fire Scout offers engineers the flexibility to fight from multiple angles, or flank targets they can't get to from the sky.”*
 
-## **Demolition Dog Autonomous Ground Drone**
+## **`Demolition Dog Autonomous Ground Drone`**
 
 Developed to solve an ethics concern of K-9 units, and subsequently creating new ones with unmanned drones, the XMQ-15 Demo-Dog is an unmanned, autonomous, quadrupedal robot. It can be equipped with a variety of equipment, from suppressed SMGs for a frontline role, marksman rifles as a remote sniper sentry, to even LMGs for suppressive fire. It even makes noises when you pet it\!
 
@@ -1895,7 +1903,7 @@ Upon purchase of the Demo Dog license \[\$10000\], you get access to the frontli
 
 Each drone has a ‘General’ stat which is any unlisted stat affected by their chassis. This usually is 1\. Their ‘Weapons’ stat is specific to the weapon mounted on their gimbal mount. Each drone is able to make a movement action and a standard action.
 
-### **XMQ-15 Demolition Dog \[Frontline\]**
+### **`XMQ-15 Demolition Dog [Frontline]`**
 
 \[\$0\]  
 \[Ground\]\[Repairable\]\[Deploy\]\[Datalink\]   
@@ -1907,7 +1915,7 @@ PEN: 2 \| Damage: 5
 
 *“The original, and ever beloved Demo Dog armed with a GCR-500 Assault Rifle. Don't fix what ain't broken.”*
 
-### **XMQ-15 Demolition Dog \[Stealth\]**
+### **`XMQ-15 Demolition Dog [Stealth]`**
 
 \[\$7000\]  
 \[Ground\]\[Repairable\]\[Deploy\]\[Datalink\]   
@@ -1919,7 +1927,7 @@ PEN: 1 \| Damage: 4
 
 *“Customised stealth package for the demo-dog. Originally created for Special Reconnaissance teams and SOCOM requirements, the package installs whisper quiet servos, strips unnecessary armour, and swaps the standard belt fed GCR-500 for a suppressed .300 blackout variant called the ‘Kitty Kat’.”*
 
-### **XMQ-15 Demolition Dog \[Marksman\]**
+### **`XMQ-15 Demolition Dog [Marksman]`**
 
 \[\$4000\]  
 \[Ground\]\[Repairable\]\[Deploy\]\[Datalink\]   
@@ -1931,7 +1939,7 @@ PEN: 2 \| Damage: 6
 
 *“Dedicated marksman variant for Long Range Recon and endurance. Strips down the armor much like the stealth variant in favor of an advanced sensor suite.”*
 
-### **XMQ-15 Demolition Dog \[Gunner\]**
+### **`XMQ-15 Demolition Dog [Gunner]`**
 
 \[\$6000\]  
 \[Ground\]\[Repairable\]\[Deploy\]\[Datalink\]   
@@ -1943,11 +1951,11 @@ PEN: 2 \| Damage: 5
 
 *“Based on prototypes found in 2018, the Gunner variant offers more firepower and ammo in exchange for poor close range performance due to the weight of the machine gun.”*
 
-## **Standoff Munitions** 
+## **`Standoff Munitions`** 
 
 The whir of electric motors and the buzz of small drones have become the new age stuka siren. Equipped with an anti-infantry warhead, 'magic missiles' are guided by their operators onto targets such as tanks or infantry before detonating. Useful against dug in targets and some armored vehicles. 
 
-### **XMQ-17 UCAV ‘Magic Missile’**
+### **`XMQ-17 UCAV ‘Magic Missile’`**
 
 \[\$9000\]  
 \[Airborne\]\[Explosive\]\[Deploy\]\[Datalink\]   
@@ -1957,7 +1965,7 @@ When deployed, the user's turn ends immediately. When attacking an enemy, the de
 
 *“The whir of electric motors and the buzz of small drones have become the new age stuka siren. Equipped with an anti-infantry warhead”*
 
-### **XMQ-18 UCAV-AT ‘Bigger Magic Missile’**
+### **`XMQ-18 UCAV-AT ‘Bigger Magic Missile’`**
 
 \[\$12000\]  
 \[Airborne\]\[Explosive\]\[Deploy\]\[Datalink\]   
@@ -1967,24 +1975,24 @@ When deployed, the user's turn ends immediately. When attacking an enemy, the de
 
 *“The whir of electric motors and the buzz of small drones have become the new age stuka siren. Equipped with a shaped charge warhead for vehicles.”*
 
-# **Fire Support**
+# **`Fire Support`**
 
-## **Secondary Gadget**
+## **`Secondary Gadget`**
 
-### **Deployable Shield**
+### **`Deployable Shield`**
 
 \[Deploy\]  
 Creates deployable cover adjacent to the user. can be picked back up for re-use. Will be destroyed with explosive damage. 3 hexes wide.
 
 *“Deployable shields create instant cover wherever, whenever. perfect for when you just don't have a fortified position, or are too lazy to get into one.”*
 
-## **Ammo and Resupply Bags** 
+## **`Ammo and Resupply Bags`** 
 
 The ammo may not be fresh off the press, but ammo is ammo. And in a fight, you’re expending lots of it. Ammo bags serve as a means for Fire Support to provide ammo to friendlies and restock their supplies during longer engagements. Operators only have so many magazines, and with the amount of ammo expended in a fight, you can quickly run out when suppressing a position, spraying, or magdumping towards them. However, you can also provide other types of ammo.
 
 There are two types of bags, Resupply bags which restock all your ammo, gadgets, and grenades. And then Ammo Bags which hold various types of special ammo.
 
-### **Resupply Bag**
+### **`Resupply Bag`**
 
 \[\$2000\]  
 \[Deploy\]\[Resupply\]  
@@ -1992,7 +2000,7 @@ Resupplies all ammo, grenades, and gadget charges. Will not resupply ammo bags o
 
 *“A bag of spare ammo. Includes auto-feeders to rapidly refill magazines with them.”*
 
-### **Ammo Bags**
+### **`Ammo Bags`**
 
 \[\$6000\]  
 \[Deploy\]\[Resupply\]  
@@ -2001,50 +2009,50 @@ Before a mission, choose an amount of charges, up to the capacity, from each amm
 
 *“A bag of unique ammo types, includes auto-feeders to rapidly fill a magazine with them.”*
 
-## **Ammo Types**
+## **`Ammo Types`**
 
 Specific to Ammo bags- ammo types change and alter the performance of your weapon. From subsonic rounds that allow you to maintain the drop on an opponent, to stopping power which increases the base damage of your weapon.
 
-### **Stopping Power**
+### **`Stopping Power`**
 
 \[\$10000\]  
 Increases the weapon’s damage by 2\.
 
 *“Loads the rounds with some extra spice, or well... Grain. It's basically overpressure and high grain ammunition.”*
 
-### **Subsonics**
+### **`Subsonics`**
 
 \[\$0\]  
 When in stealth, wont cause an alertness check when firing. When disengaged, firing will not re-engage you. When cloaked, it will keep you cloaked even when firing. Reduces weapon damage by 1\.
 
 *“Underloads and optimizes the rounds to sit at just below supersonic and transonic speeds. Removes the distinct 'crack' of supersonic rounds and makes your shot signature significantly quieter as a result. Doesn't mean it won't ‘whizz’ and ‘hiss’ though.”*
 
-### **High Velocity**
+### **`High Velocity`**
 
 \[\$3000\]  
 Increases Long, ELR, and EELR Range Band modifier with a \+1 bonus.
 
 *“Optimizes the rounds to shoot faster and flatter. It won't make them any quieter, but some people say it turns it into a point and shoot adventure game.”*
 
-### **Match Grade**
+### **`Match Grade`**
 
 \[\$6000\]  
 Increases Close and Medium Range Band modifier with a \+1 bonus.
 
 *“High quality ammunition built for competition shooting. Improves close range performance through improved powders that fit better within the tolerances of the firearm. Essentially, bougie ammo.”*
 
-### **Frangible**
+### **`Frangible`**
 
 \[\$5000\]  
 If a target is shot in the legs, they are now afflicted with \[Debilitated\]. Reduce penetration to 1\.
 
 *“Special ammo that spalls easier, reduces penetration due to the softer, frangible function.”*
 
-## **Mortar Systems**
+## **`Mortar Systems`**
 
 Indirect fire is a powerful tool, you can hit people from behind a building, behind cover, and more from the click of a button. Unmanned mortar systems can be used from a tacpad or ATAK, and allow for the user to hit targets from above for devastating effect. The travel time for these mortars is one turn, and with limited ammo, each round has to count. Mortars favor good pre-planning and open areas, but also require an aerial line of sight to hit a target.
 
-### **X-89 AMS (Auto-Mortar)**
+### **`X-89 AMS (Auto-Mortar)`**
 
 \[\$9000\]  
 \[H-Wep\]\[Deploy\]\[Datalink\]  
@@ -2055,7 +2063,7 @@ Ammo: 4
 
 *“Simplifies the math of indirect fire into a 'point and click' adventure game. Allows the user to set up a remote mortar, designate targets, and then deliver ordnance from anywhere within an AO accurately.”*
 
-### **X-89 HE rounds**
+### **`X-89 HE rounds`**
 
 \[\$0\]  
 \[Explosive\]  
@@ -2065,7 +2073,7 @@ Pen 1 \| 8 DMG
 
 *“Standard High Explosive Ordnance. Kaboom.”*
 
-### **X-89 ACERM rounds (Guided)**
+### **`X-89 ACERM rounds (Guided)`**
 
 \[\$5000\]  
 \[Explosive\]\[Datalink\]  
@@ -2076,7 +2084,7 @@ If the target is pinged, the attacker test is made with an extra dice. If a vehi
 
 *“Guided penetration rounds that change trajectory mid air to strike a target accurately.”*
 
-### **X-89 SMK rounds (Smoke)**
+### **`X-89 SMK rounds (Smoke)`**
 
 \[\$4500\]  
 \[Obscure\]  
@@ -2087,7 +2095,7 @@ Applies ‘very dimly lit’ effect to an area. Removes \[Pinged\] if a target i
 
 *“Creates a plume of smoke around a designated location to cut off lines of sight.”*
 
-### **X-89 SRN rounds (Sauron)**
+### **`X-89 SRN rounds (Sauron)`**
 
 \[\$6000\]  
 \[Ping\]\[Loitering\]  
@@ -2099,7 +2107,7 @@ Upon fumble, the Sauron will tag no targets. Can be shot down.
 
 *“Hangs in the sky via a parachute and pings targets with a bright red glare. Can be shot down.”*
 
-### **X-89 EMP rounds**
+### **`X-89 EMP rounds`**
 
 \[\$3500\]  
 \[EMP\]  
@@ -2111,7 +2119,7 @@ Electronics will return in 1 turn from when it was deployed..
 
 *“Starshell rounds’ bigger brother. No longer are you just jamming comms, but now you're full on cutting all power to devices in an area.”*
 
-### **X-89 ILM rounds (Illumination)**
+### **`X-89 ILM rounds (Illumination)`**
 
 \[\$1700\]  
 \[Vision\]  
@@ -2122,7 +2130,7 @@ Blinds Thermal and Night vision.
 
 *“Hangs in the sky and illuminates a wide area, also rings the dinnerbell to where the fight is.”*
 
-## **Exosuit Frames**
+## **`Exosuit Frames`**
 
 Large, bulky, and whirring loudly as servos assist your every step- Exosuits allow the user to carry around heavier gear such as Juggernaut Suits without losing as much mobility. However, the ability to carry as much gear comes at the cost of requiring the suit to be active and relying on external systems to bear the load for you. 
 
@@ -2132,7 +2140,7 @@ The exosuit itself can be disabled by powerful EMPs, afflicting the user with \[
 
 A technical engineer can repair exosuits using a \[Repair\] action, this repairs all leg or arm joints at the same time. You can take off and put back on an exosuit as a \[Deploy\] action.
 
-### **Juggernaut Suit**
+### **`Juggernaut Suit`**
 
 \[\$32000\]  
 \[Armor\]\[Half-Exo\]  
@@ -2142,11 +2150,11 @@ Exosuit limbs are now part of the armor. Each body part (Legs, Arms, Torso) has 
 
 *“Repurposed EOD suit equipped with a half-exo to assist with movement. Provides a two stage armor system, where the outer layer of armor ‘soaks’ damage before it begins to strip and fall apart with further impacts.”*
 
-## **Deployables**
+## **`Deployables`**
 
 Deployables encompass more of the ‘Support’ of Fire Support, encompassing items such as the MPAPS Trophy System,or Deployable Barricade. These tools allow fire support to quickly defend the team against incoming fire, mortars, or even CAS with the MPAPs.
 
-### **MP-APS**
+### **`MP-APS`**
 
 \[\$13000\]  
 \[Deploy\]\[Intercept\]  
@@ -2157,22 +2165,22 @@ Deployables encompass more of the ‘Support’ of Fire Support, encompassing it
 
 ## 
 
-# **Medic**
+# **`Medic`**
 
-## **Secondary Gadget**
+## **`Secondary Gadget`**
 
-### **Medic Bag**
+### **`Medic Bag`**
 
 \[Deploy\]\[Medical\]  
 Resupplies all AFAKs and IFAKs, requires someone to come directly to the hex it is deployed on to resupply. Each party member can only resupply once. Includes a stim pistol to use AFAKs and IFAKs on others from range, which requires an \[L-Wep\] test against a threshold of 3 \+ the amount of range bands between you and the target. Starting at \+0 for close range, to a maximum of \+2 long range. Cannot fire past Long Range.
 
 *“One cannot carry all the medicine they need on them at all times. However, the revolutionary idea of ‘stuff everything else into another bag and carry it too' was invented, which the Medic Bag utilizes.”*
 
-## **Nanite Stimulants and Boosters**
+## **`Nanite Stimulants and Boosters`**
 
 Nanite stimulants and boosters are fast acting nanomachines that supplement, and sometimes replace, the usual of tourniquets, bandages, and more. Nanites are split into two categories, \[Stimulants\] and \[Boosters\]. Stimulants are intended to heal and negate maluses to characters, while boosters are for improving what a character can do by either boosting their stats or giving them more actions in a turn.
 
-### **Nanite Pouch**
+### **`Nanite Pouch`**
 
 \[\$4000\]  
 \[Deploy\]\[Medical\]  
@@ -2181,7 +2189,7 @@ Holds all of the nanite stims for a medic. Before a mission, choose an amount of
 
 *“Contains all the stimulants and boosters a medic can carry, from regenerative nanites that heal you, to performance enhancing ones that let you react faster. Includes a stim pistol for ranged applications.”*
 
-### **Regen Nanite Kit (RNK)**
+### **`Regen Nanite Kit (RNK)`**
 
 \[\$4000\]\[Stimulant\]  
 Once, immediately heal 1 deep wound. At the end of each turn, heal 1 deep wound or its flesh wound equivalent.  
@@ -2189,14 +2197,14 @@ Lasts for (1d6 turns+ Medical Skill)/ turns rounded down, starting on the turn i
 
 *“Advanced nanomachines automatically help stop bleeding, apply painkillers, and make getting shot a little less un-fun.”*
 
-### **Shock Nanite Kit (SNK)**
+### **`Shock Nanite Kit (SNK)`**
 
 \[\$2000\]\[Stimulant\]  
 Revives a character from DBNO instantly with only a flesh wound. The turn after- remove a flesh wound.
 
 *“A concoction of nanites from every kind to stave off death and keep someone in the fight. Painkillers, coagulants, and stimulants get someone back on their feet instantly.”*
 
-### **Traumadol Nanite Kit (TNK)**
+### **`Traumadol Nanite Kit (TNK)`**
 
 \[\$3000\]\[Stimulant\]  
 Ignore the effects of wound modifiers on tests, or any afflictions caused by wounds or damage to yourself. A character can still enter system shock or go down from their instant death threshold.  
@@ -2204,7 +2212,7 @@ Lasts for (1d6 turns+ Medical Skill)/2 turns rounded down, starting on the turn 
 
 *“Retooled for killing any and all pain, Truamadol Nanites make the user feel nothing, other than emotion. We didn't disable that just yet.”*
 
-### **Adrenal Nanite Kit (DTNK)**
+### **`Adrenal Nanite Kit (DTNK)`**
 
 \[\$6000\]\[Booster\]  
 Adds another standard action to the target.  
@@ -2212,7 +2220,7 @@ Lasts for the turn
 
 *“Created to simulate a release of adrenaline via nanites, the Adrenal Nanites give you a kick of energy in the moment.”*
 
-### **Nootropic Nanite Kit (HANK)**
+### **`Nootropic Nanite Kit (HANK)`**
 
 \[\$10000\]\[Booster\]  
 Adds another standard and movement action, reduces maluses from movement by 1\.  
@@ -2220,23 +2228,23 @@ Lasts for the turn.
 
 *“Utilizing the power of nootropics and nicknamed 'high alert', these nanites give you a much more powerful boost of energy as they also mix in adrenaline. Leading to a single use but highly effective combat stimulant.”*
 
-### **Ligament Restorative Kit (LRK)**
+### **`Ligament Restorative Kit (LRK)`**
 
 \[\$9000\]\[Booster\]  
 Temporary increases all Alertness/Body skills to level 2\. Any skills above level 2 remain at their level.  
 Lasts for two turns.
 
-### **Metabolic Overdrive Kit (MOK)**
+### **`Metabolic Overdrive Kit (MOK)`**
 
 \[\$15000\]\[Booster\]  
 Temporary increases all Alertness/Body skills to level 3\. Any skills above level 3 remain at their level.  
 Lasts for two turns. Causes the character to become \[Exhausted\] on the turn after the effect ends reducing their Alertness and Body skills to 1 for that turn.
 
-## **Deployable Barricades**
+## **`Deployable Barricades`**
 
 Quick to set up- the deployable barricades allow a medic to quickly block off a line of sight, or provide cover to their team if need be. As well as offering ways to get odd angles on other targets by mantling on-top of the barricade.
 
-### **Deployable Barricade**
+### **`Deployable Barricade`**
 
 \[\$5500\]  
 \[Deploy\]\[Obscure\]  
@@ -2245,13 +2253,13 @@ Creates a 4 hex long piece of tall cover in any direction next to the user. This
 
 *“An enlarged version of the deployable cover, this version unfolds rapidly after a few seconds when a cord on its base is yanked, flooding the kevlar with a rapidly expanding foam that unfolds it and then hardens into a HESCO-like barricade.”*
 
-## **Combat/Healing Utility Drone**
+## **`Combat/Healing Utility Drone`**
 
 The C/HUD, or Combat/Healing Utility Drone, is a specialized drone only available to Medics. It’s a small quadcopter fitted with micro-drones on its underside that allow it to provide a variety of nanites to keep someone alive, passively heal them, or even boost them.
 
 Some drones have an uptime and downtime. The uptime starts during the turn the drone is deployed and reduces by 1 at the end of the operator’s turn. When there isn't any uptime left, it returns to the operator and requires a certain amount of downtime to recharge starting from the end of the turn the drone was brought back. If no uptime is listed, its effects only last for the turn and then it’s recalled (Uptime: 1 turn)
 
-### **C/HUD Lifesaver**
+### **`C/HUD Lifesaver`**
 
 \[\$9000\]  
 \[Deploy\]\[Airborne\]\[Stimulant\]  
@@ -2262,7 +2270,7 @@ These effects only last during the drone’s uptime, and upon that uptime runnin
 
 *“A small quadcopter fitted with a microdrone dispenser. Each microdrone is loaded with stimulants to heal someone during a fight that lands and inject small dosages of nanites on the target whenever they take damage. Also has an ascii face on its underside.”*
 
-### **C/HUD Flowstate**
+### **`C/HUD Flowstate`**
 
 \[\$6000\]  
 \[Deploy\]\[Airborne\]\[Booster\]  
@@ -2275,18 +2283,18 @@ These effects only last during the drone’s uptime, and upon that uptime runnin
 
 ### 
 
-# **Sharpshooter**
+# *`Sharpshooter`**
 
-## **Secondary Gadget**
+## **`Secondary Gadget`**
 
-### **BUDDI HUD Integration**
+### **`BUDDI HUD Integration`**
 
 \[Datalink\]  
 Provides users with an extra \+1 bonus on all pinged or marked targets in LR-EELR range bands.
 
 *“The 'Ballistic Universal Distance Demarcation Indicator' HUD integration is a nifty piece of software Gold Coast developed to give snipers an edge in long range engagements. Namely by giving them a lead and drop indicator on pinged targets.”*
 
-## **Surveillance Drones**
+## **`Surveillance Drones`**
 
 Surveillance drones range from small hummingbird sized drones that scan and track targets, to high-tech echolocating drones that ping everyone in a large area. These drones are deployed in different ways, with the larger drones remaining in the air from the start of a mission while smaller drones are deployed directly from an operator’s hand. 
 
@@ -2298,7 +2306,7 @@ Some drones have an uptime and downtime. The uptime starts during the turn the d
 
 Each drone has a ‘General’ stat which is any unlisted stat affected by their chassis. This usually is 1\.
 
-### **Hummingbird Reconnaissance Drone (MUAV)**
+### **`Hummingbird Reconnaissance Drone (MUAV)`**
 
 \[ \$6000 \]  
 \[Airborne\]\[Repairable\]\[Deploy\]\[Ping\]\[Datalink\]\[IR\]  
@@ -2309,7 +2317,7 @@ Spot traps, gadgets, vehicles, and more within the world hex via a quick scan be
 
 *“Built off the chassis of the PD-105 Black Hornet, Hummingbird reconnaissance drones are a unique modification tying in BUDDI spotting software, Infrared imaging, and a hardened datalink uplink.”*
 
-### **Silver Bird UAV (SUAV)**
+### **`Silver Bird UAV (SUAV)`**
 
 \[ \$8000 \]  
 \[Airborne\]\[Repairable\]\[Deploy\]\[Ping\]\[Designate\]\[Datalink\]\[NVG\]  
@@ -2320,7 +2328,7 @@ Pings in a large area, extending to 3 world hexes from and including the encount
 
 *“Built off of the Marine's SUAV, the Silver Bird is an autonomous drone that orbits the user at a high altitude to mark targets. Has only NV. Pings for every turn it is up.”*
 
-### **Bumblebee Echolocator MAV (EMAV)**
+### **`Bumblebee Echolocator MAV (EMAV)`**
 
 \[ \$13000 \]  
 \[Airborne\]\[Repairable\]\[Deploy\]\[Mark\]\[Datalink\]  
@@ -2330,31 +2338,31 @@ When activated using a \[Deploy\] action, it creates a large humming noise as it
 
 *“Survey drone utilizing echolocation to mark moving enemies. Shakes the ground when activated, but will always provide a ping. Can be shot down easily once noticed, and is kinda fat.”*
 
-## **Traversal Tools**
+## **`Traversal Tools`**
 
 Traversal tools allow someone to quickly and rapidly move across an area, or region, without having to use a vehicle. For most of the tools- it is assumed the characters themselves have a motorized ascender on them unless it comes pre-packaged with the gear.
 
-### **Grappling Hook**
+### **`Grappling Hook`**
 
 \[ \$1000 \]  
 \[Deploy\]\[Traversal\]  
 2 Charges.  
 When deployed using a \[Deploy\] action against an incline or vertical surface, it allows you to quickly climb up it using a Climb test with a threshold of your armor class. The grappling hook can be deployed up to three stories (6 steps in elevation) and only within close range of a ledge using a Throw test against the steps of elevation of the ledge you’re grappling to. A grappling hook can be re-used if picked up after deployment. In *Grand Operations* It can be used to override the original climb test with the one it provides.
 
-### **Zipline**
+### **`Zipline`**
 
 \[ \$5000 \]  
 \[Deploy\]\[Traversal\]\[M-wep\]  
 3 Charges  
 When deployed using a \[Deploy\] action, pick a hex further than medium range and within line of sight, abiding by elevation rules. When a hex is selected that isn't the one the shooter is on- they can fire the Zipline using an M-Wep test against a threshold of 1+ the amount of range bands between them and the selected hex (LR would be 2 EELR being 4). Upon failure- the zipline fails to catch and the charge is spent. Characters who interact with the zipline can sacrifice one range band of movement for moving between both points of the zipline freely. In *Grand Operations*\- it allows you to traverse up to 6 hexes unimpeded.
 
-## **Special Rounds**
+## **`Special Rounds`**
 
 A sniper can only do so much from range. Look for targets of opportunity, wait, watch the area patiently, and then fire when they’re ready and certain of their shot. However, sometimes those targets of opportunity don't want to come out, or a camera is watching, or you just need something to make an impossible shot just that much more possible. Special Rounds are bullets that can do a variety of things, from creating a small EMP pulse to disable electronics temporarily, to Smart rounds that negate windage and falloff entirely to ensure they hit their mark. 
 
 When activated, the user takes out the current round in the chamber of their rifle and replaces it with the special round using a \[Deploy\] action. This does not take a turn of ammo from the weapon when fired.
 
-### **Special Ammo**
+### **`Special Ammo`**
 
 \[ \$6000 \]  
 \[Deploy\]\[Shoot\]  
@@ -2363,28 +2371,28 @@ Before a mission, choose an amount of rounds, up to the capacity, from each ammo
 
 *“Special ammo allows for sharpshooters to have a greater effect with their bullets than just killing people. From disabling electronics with a condensed EMP round, to punching through even the heaviest of body armor with AP rounds.”*
 
-### **LRE (Lure) Round**
+### **`LRE (Lure) Round`**
 
 \[ \$0 \]  
 Reduces damage by 3, but makes a ping and a noise that makes enemies investigate within medium range of its impact point. Subsonic.
 
 *“Lures an enemy towards a specific location. Has a lower drop, and a lower lethality, and makes a cute chirping sound.”*
 
-### **AP Round**
+### **`AP Round`**
 
 \[ \$7000 \]  
 Increases round penetration by 1\. Negates the effects of two stage armor systems (juggernaut suits)
 
 *“High penetration bullets that improve the penetration value of a weapon by 1.”*
 
-### **SMRT (Smart) Round**
+### **`SMRT (Smart) Round`**
 
 \[ \$10000 \]  
 Can only be used on marked or pinged targets, Adds a flat \+1 to the roll.
 
 *“Locks onto a target and adjusts for bullet drop and windage automatically. Effectively removes the math from shooting, beyond gauging travel time.”*
 
-### **EMP Round**
+### **`EMP Round`**
 
 \[ \$6000 \| Sharpshooter \]  
 Disables and disrupts electronics for 1 turn with a 1 hex AOE where it landed. Can disrupt APS and vehicle systems if aimed correctly.
@@ -2393,24 +2401,24 @@ Disables and disrupts electronics for 1 turn with a 1 hex AOE where it landed. C
 
 ## 
 
-# **Trapper**
+# **`Trapper`**
 
-## **Secondary Gadget**
+## **`Secondary Gadget`**
 
-### **Counterspell Infiltration Device**
+### **`Counterspell Infiltration Device`**
 
 \[Datalink\]  
 Cannot be pinged or marked.
 
 *“Developed from the STALKER PRD, the X-55 'Counterspell' infiltration device is a specialized signal jammer to deny the enemy a 'ping' or mark on where you are.”*
 
-## **Traps**
+## **`Traps`**
 
 Living up to the Trapper Classes namesake, booby traps are designed to kill or incapacitate hostiles who trigger them. These traps come in a variety of forms with each trap having its own specific role to fulfill. For example, shock sticks electrocuting a target, holding them in place for finishing blows from afar or up close, whereas C4 explosives are meant to create a large explosion which can be remotely detonated from afar. 
 
 When a trap is deployed as a \[Trap\] the attacker makes a disguise to blend it in against the terrain. Whenever a defender is near the mine or would otherwise trigger it- they make an alertness test against the threshold set by the attacker’s disguise test. As a bonus action (Eyes Up) characters can scan an area ahead for traps using their Notice skill However- this only checks for traps within close range.
 
-### **Shock Sticks**
+### **`Shock Sticks`**
 
 \[ \$4000 \]  
 \[Deploy\]\[Throw\]\[Electric\]  
@@ -2427,7 +2435,7 @@ Forces a Body check against 4 when caught in the trap.
 
 *“Shock Sticks are quiet, non-lethal traps which can be used to stealthily dispatch guards or patrols, bar the noise of them being tased.”*
 
-### **Claymores**
+### **`Claymores`**
 
 \[ \$3500 \]  
 \[Deploy\]\[Explosive\]\[Trap\]  
@@ -2439,7 +2447,7 @@ If a contact or object enters between the diagonal AOE of the claymore- it will 
 
 *“Shotgun in a tin. Riddles a target with ball bearings when triggered, and will auto-detonate by itself whenever something passes by. Don't worry, it won't fire if friendlies are near.”*
 
-### **Lil Mac'**
+### **`Lil Mac'`**
 
 \[ \$2500 \]  
 \[Deploy\]  
@@ -2449,7 +2457,7 @@ When triggered, mine props up and knocks the defender out for a total of 4 turns
 
 *“KNOCKOUT\! When activated, Lil Mac springs up from the ground and smacks into the enemy’s face, knocking them down.”*
 
-### **C4**
+### **`C4`**
 
 \[ \$6000 \]  
 \[Deploy\]\[Throw\]\[Explosive\]  
@@ -2462,7 +2470,7 @@ Attacker Disguise vs Defender Alertness \[Trap\]
 
 *“Better known as 'jeep stuff', C4 is a malleable material that when introduced to an electric charge—detonates spectacularly. There are a lot of use cases. Get creative.”*
 
-### **M5 SLAM**
+### **`M5 SLAM`**
 
 \[ \$8000 \]  
 \[Deploy\]\[Throw\]\[Explosive\]  
@@ -2479,7 +2487,7 @@ Can be deployed on any surface with either:
 
 *“Jeep stuff's younger, more tech-savvy cousin, M5 SLAMs are AT/Demo charges that can be set to detonate under a variety of circumstances. Easy to program, easy to detonate, and even float in water to act as aquatic mines.”*
 
-### **Cyberwarfare**
+### **`Cyberwarfare`**
 
 In addition to traps, trappers also have another form of trickery up their sleeve, cyberwarfare From signals intelligence to abusing networks, Cyberwarfare is a trapper’s second specialty
 
@@ -2489,7 +2497,7 @@ All hacks are successful and the opposed tests are made to determine how messy o
 
 HEAT is used to make actions against a team, and can either be spent to reduce your traceability malus by consuming an amount of HEAT, or for every 3 HEAT gained- can be consumed to make a free hack against an enemy. This free hack will cause MAP.
 
-### **Cyberwarfare Suite**
+### **`Cyberwarfare Suite`**
 
 \[ \$9500 \]  
 \[Datalink\]\[Deploy\]  
@@ -2497,14 +2505,14 @@ Provides access to the cyberwarfare suite. All hacks are successful and the oppo
 
 HEAT is used to make actions against a team, and can either be spent to reduce their traceability malus by consuming an amount of HEAT, or for every 3 HEAT against a team, can be consumed to make a free hack against an enemy. This free hack will cause or be affected by MAP.
 
-### **Cooldown**
+### **`Cooldown`**
 
 \[ \$0 \]  
 Lowers your HEAT by 2
 
 *“Automatically scrambles your position and traceable data to shake enemy cyberwarfare or intrusion countermeasure software.”*
 
-### **Puppet**
+### **`Puppet`**
 
 \[ \$0 \]  
 Allows you to open select doors and see through cameras. Does not work with drones, combat vehicles, or HUDs.
@@ -2517,49 +2525,49 @@ Ping
 
 *“Accesses local cameras and devices and pings contacts it can find.”*
 
-### **Sever**
+### **`Sever`**
 
 \[ \$3000 \]  
 \[-1 Traceability\] Disable an enemy's ability to call reinforcements, mark targets, or control drones for 2 Turns.
 
 *“Accesses a specific target and cuts their connection to all downlink and uplink connections, effectively 'severing' them from their own command.”*
 
-### **Feedback**
+### **`Feedback`**
 
 \[ \$5000 \]  
 \[-2 Traceability\] Interrupts an enemy and applies a \-1 to all actions for their turn. Countered by disabling \[Datalink\] via a bonus action.
 
 *“Deafens a target and scrambles their communications system, making them unable to communicate with others through a deafening tone. Very effective in annoying enemies to forcefully disable their radios, or disrupting them entirely”*
 
-### **Traceback**
+### **`Traceback`**
 
 \[ \$7000 \]  
 \[-3 Traceability\] Pings all enemies within the world hex.
 
 *“Ping's bigger brother, penetrates into an enemy datalink to trace it back to everything using it. Pings any and every enemy on the local network.”*
 
-### **Mass Hack**
+### **`Mass Hack`**
 
 \[ \$10000 \]  
 \[-4 traceability\] \[Disables\] all enemy electronics within the world hex. Disables radio, cameras, and tech like HUDs, turrets, and drones. Effective against vehicles to narrow crew awareness. Lasts for 2 turns.
 
 *“Brute forcing one's way into all local networks, this locks out all enemy users from the datalink. However, it will also spread to the rest of the connected signals, leading to a mass lockout that spreads to vehicles, drones, and more.”*
 
-### **Burnout**
+### **`Burnout`**
 
 \[ \$11000 \]  
 \[-5 Traceability\] Causes a one turn timer to start on all enemy electronics, if the enemies don't react within that turn and disable their equipment using a Bonus Action- their electronics burn and are permanently disabled. Vehicle electronics are disabled for the next turn and need to restart.
 
 *“Connects to all devices on a network and overclocks the CPU of the to burn and disable them. Takes one turn to overclock, but permanently disables that device if successful. When used against vehicles, it automatically leads to a shutdown of non-essential systems to protect itself, effectively kneecapping them until the reboot process can start.”*
 
-### **Mass Crash**
+### **`Mass Crash`**
 
 \[ \$12000 \]  
 \[-5 traceability\] \[Disables\] all enemy electronics within the world hex. Disables radio, cameras, and tech like HUDs, turrets, and drones. Effective against vehicles to narrow crew awareness. Disables all non-natural lighting. Lasts for 3 turns.
 
 *“Much like Mass Hack and Burnout, Mass Crash also penetrates into an enemy's network- but goes even deeper. Going as far as to intrude into the local power grid to disable everything in the local area. Lights, power, and all enemy electronics are severed and shut down. Useful for creating either perfect darkness to escape, or an opening to push while hostiles. are confused and dazed.”*
 
-# **Gear Slots**
+# *`Gear Slots`**
 
 Beyond standard-issue weapons and consumables, characters can also buy into gearsets developed and licensed by private manufacturers tailored towards specific use cases, alongside more general equipment to fill the 4 gear slots a character has:
 
@@ -2579,8 +2587,8 @@ Pieces of gear are then split into different tiers determined by their effective
 | ----- | ----- | ----- |
 | **1** | \$3,000 | Universal, can work regardless of gadget. However, it has a niche use case. |
 | **2** | \$5,000 | Universal, can work regardless of gadget. Has a consistent effect during or outside of a fight. |
-| **3** | \$10,000 | Usually requires a specific gadget to be effective. Majorly affects action economy, or provides a new use case to your gear. |
-| **4** | \$14,000 | Requires a specific gadget or piece of equipment to be effective. Provides a combination of the prior tiers, changes or adds to the mechanics of a piece of equipment, or reduces downsides entirely. |
+| **3** | \$9,000 | Usually requires a specific gadget to be effective. Majorly affects action economy, or provides a new use case to your gear. |
+| **4** | \$12,000 | Requires a specific gadget or piece of equipment to be effective. Provides a combination of the prior tiers, changes or adds to the mechanics of a piece of equipment, or reduces downsides entirely. |
 
 There are 4 major manufacturers, those being 
 
@@ -2614,7 +2622,7 @@ And then some unique manufacturers that provide both universal and class specifi
 
 # Rifleman
 
-# **Thumper (GC: STL)**
+# **`Thumper (GC: STL)`**
 
 *Focuses on making you, the grenadier, the single most bombastic member of your team. You're like a traffic cop with automatic rifles and grenade launchers... Bad Analogy.*
 
@@ -2622,7 +2630,7 @@ And then some unique manufacturers that provide both universal and class specifi
 
 *Gold Coast Seattle has a lot of chemical RnD going on in their underground limestone deposit. One of those projects is to design new explosive compounds to provide you more bang for your buck. We've stuffed more nitro into your 40mm explosives. Have fun.*
 
-**Effect**: Explosive 40mm rounds now have a 3 hex AOE, however can only be fired to a max of long range due to the weight. 
+**Effect**: Explosive 40mm rounds now have a 2 hex AOE, however can only be fired to a max of long range due to the weight. 
 
 **Advanced Trajectory Algorithms \[Headgear\] \[Tier 2\]**
 
@@ -2647,7 +2655,7 @@ And then some unique manufacturers that provide both universal and class specifi
 
 **Effect:** Replaces your UBGL with a 40mm rotary launcher. You can now **\[Spray\]** when using the UBGL
 
-# **Forward Controller (MSMK)**
+# **`Forward Controller (MSMK)`**
 
 *Focuses on improving your ability to control the battlespace. As a legendary FAC once said- "Harriers are for bagpipes and close air support. Yes, I am a master at both".*
 
@@ -2674,7 +2682,7 @@ environment or wounds.
 
 *Utilizing a longer exposure time for the spotter grenades after they've taken their first snapshot, we are able to have them loiter around to keep track of targets.*
 
-**Effect**: Pings from the 40mm Spotter on vehicles now lase them. Pings from the 40mm spotter now last for 2 turns.
+**Effect**: Pings from the 40mm Spotter on vehicles now lase them. Pings from the 40mm spotter loiter for 2 turns.
 
 **Voice Of Command \[Patch\]**
 
@@ -2682,7 +2690,7 @@ environment or wounds.
 
 **Effect:** Rally is now a bonus action. Rally can be used on downed characters to get them back on their feet with 3 deep wounds.
 
-# **Precision Burst (GC: AUS)**
+# **`Precision Burst (GC: AUS)`**
 
 *Focuses and improves the X-50 and provides more uses for the airburst effect. Despite the limitations, there’s a lot you can do with the size the X-50 provides.*
 
@@ -2716,7 +2724,7 @@ environment or wounds.
 
 **Effect:** When using the X-50, gain the benefits of **Thermal**
 
-# **Multirole (TS Dynamics)**
+# **`Multirole (TS Dynamics)`**
 
 *Focuses on improving a rifleman’s ability to be a jack of all trades, master of none. Carry more gear, become a master of arms.*
 
@@ -2749,7 +2757,7 @@ environment or wounds.
 
 **Effect:** In all cases, you will at least roll with one dice in all weapon tests.
 
-# **Fire Bender (ISHIDA)**
+# **`Fire Bender (ISHIDA)`**
 
 *Focuses on providing a more ‘fiery’ effect to your munitions. Out of the frying pan and into the fire, burn everything.*
 
@@ -2777,7 +2785,7 @@ environment or wounds.
 
 # Raider
 
-# **Shinobi’s Shawl (MSMK)**
+# **`Shinobi’s Shawl (MSMK)`**
 
 **Feather Step Boots \[Equipment\] \[Tier 2\]**  
 Improved gel tech from the civilian running market, gel soles not only give the wearer an incredibly comfy shoe but also enable the wearer to move near silently.   
@@ -2795,7 +2803,7 @@ A small modification to the ARD glasses that projects an uncannily menacing ligh
 Specialised Armour that enhances the battery capacity of Octo Camouflage and STALKER Digital Presence Reducer, allowing the user to operate both devices for extended periods.   
 **Effect:** Adds an additional turn to both Octo Camo and STALKER digital Presence Reducer. 
 
-# **Trailblazer (TS Dynamics)**
+# **`Trailblazer (TS Dynamics)`**
 
 **Counter-Flash Gating \[Headgear\] \[Tier 3\]**  
 Using the Augmented reality display alongside a special counter-frequency, your comms and ARD will automatically negate the effects of flashbangs.  
@@ -2815,7 +2823,7 @@ A lighter, more comfortable version of your standard issue boots. Less prone to 
 
 # Technical Engineer
 
-# **Storm Caller (GC: STL)**
+# **`Storm Caller (GC: STL)`**
 
 *Focuses on improving the capabilities of the UCAV and other UCAV style drones.*
 
@@ -2839,7 +2847,7 @@ A lighter, more comfortable version of your standard issue boots. Less prone to 
 *Sent as a gift with purchase when ordering the entire Storm Caller line, this patch depicts a shirtless wizard casting a spell that emits dozens of FPV drones from his hands*  
 **Effect:** UCAVs and UCAV-ATs can be set to loiter mode, flying to a specific hex within Long Range of the launch point and will proceed to autonomously strike enemies when they move within Medium Range of the loiter point, prioritizing a selected class
 
-# **Technical Symbiosis (GC: AUS)**
+# **`Technical Symbiosis (GC: AUS)`**
 
 *A set of drone-command-and-control equipment that enhances coordination between a Technical Engineer and their active drone. When the engineer understands their assigned drone so innately, there comes a time \- or times \- to capitalise on that understanding.*
 
@@ -2863,7 +2871,7 @@ A lighter, more comfortable version of your standard issue boots. Less prone to 
 *Reconfigure your operator-drone connection to dynamically synchronise with nearby friendly drones around both ends of the main link. The bandwidth is available; might as well fill it.*  
 **Effect**: Effects of this Gear Set’s pieces, excluding Improved Ammunition Control, apply to every drone within close range of you.
 
-# **Mechanical Surgeon**
+# **`Mechanical Surgeon (MSMK)`**
 
 **Field Live-Diagnostic Glasses \[Headgear\]\[Tier 2\]**  
 **Effect**: While in \[Datalink\], gain the effects of \[Pinged\] on enemy drones that are damaged below 20HP. 
@@ -2882,7 +2890,7 @@ A lighter, more comfortable version of your standard issue boots. Less prone to 
 
 # Combat Engineer
 
-# **Burrowing Beaver (GC: STL)**
+# **`Burrowing Beaver (GC: STL)`**
 
 **Burrowing Munitions Carrier \[Vest\]\[Tier 4\]**  
 Replaces Rocket Launchers conventional High Explosive munitions with slow firing, burrowing munitions that tunnel through armour and cover before shooting out steel ball bearings in a 4 hex diagonal blast radius. Effective at clearing out dug in enemies and killing unprotected vehicle crews without excessive damage to the vehicle's structure.   
@@ -2900,7 +2908,7 @@ Made with a synthetic gel layer cushioning, and a durable rubberised leather out
 A high tech shock absorbing gel applied to the back of armour plates designed to minimise shock from ballistics and blunt force trauma.  
 **Effect:** Allows the user to Brace when prone and outside of cover. 
 
-#  **Punting Panther (GC: AUS)**
+#  **`Punting Panther (GC: AUS)`**
 
 ### **F/ULIR LW Helmet \[Headgear\]\[Tier 1\]**
 
@@ -2932,7 +2940,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 *A patch doubling as a round holder for a single, custom-worked round, with a saboted core bullet that itself is made up of dual tandem-stacked penetrators (tungsten carbide front, tungsten alloy rear), spaced by a small spark-triggered HE charge, and microelectronic spin-guidance controls. Your almost literal magic bullet\!*  
 **Effect**: Gain an additional Anti-Material Rifle/HVAM Railgun ammo; this specific ammo gains AP and SMRT effects as per Sharpshooter’s Special Ammo rules, and requires a \[Deploy\] to load. This additional ammo cannot be \[Resupplied\] in-mission.
 
-# **Slithering Serpent**
+# **`Slithering Serpent (MSMK)`**
 
 **FirstLook Target Acquisition Flip Sight \[Headgear\] \[Tier 2\]**  
 *“Using the datalink- an augmented reality flip sight is created on the top of your launcher that corresponds to pings- and syncs with your munitions.”*  
@@ -2956,7 +2964,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 
 # Fire Support
 
-# **Directly Indirect (GC: STL)**
+# **`Directly Indirect (GC: STL)`**
 
 **Improved Parabolic Calculator \[Gear\]\[Tier 4\]**  
 *“Integrating new parabolic calculators that take into account weather conditions as well as the aerodynamics of the specific shell, you can now calculate and visually see where your rounds will land with greater accuracy when separated from the mortar system itself.”*  
@@ -2978,7 +2986,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 *“A patch of a barrage of mortar shells both from the mortar and landing in a circle around the globe, like an ouroborous. Includes a new loading mechanism for your mortar, which allows them to now rapidly fire off shells in a pinch.”*  
 **Effect:** You can now **\[Spray\]** your mortar shells.
 
-# **Stim Junkie (Syntek)**
+# **`Stim Junkie (Syntek)`**
 
 **Integrated Defibrillator \[Vest\]\[Tier 4\]**  
 *“A low profile integrated defibrillator integrated into the back of the front plate bag that sends an electrical shockwave through the users chest the moment the operator's systems indicate their heart has stopped.“*  
@@ -3000,7 +3008,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 *“A complimentary patch courtesy of Syntek for your continued service in pushing the medical field forward towards a brighter tomorrow.”*  
 **Effect:** Upgrades the effect of the Adrenal Spinal Shot to now also provide an extra movement action. Damage taken to yourself while the suit health is above one fifth now abides by wound overflow.
 
-# **Bullet Baker**
+# **`Bullet Baker (TS Dynamics)`**
 
 **“Dealmaker” Ammunition Tracker Sight Widget \[Headgear\]\[Tier 4\]**  
 *“Using similar throwing algorithms to grenades, but just fine tuned for supply packs and magazines, you can now throw ammo to teammates more effectively.”*  
@@ -3024,7 +3032,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 
 # Medic
 
-# **Minoan Medic System (TS Dynamics)**
+# **`Minoan Medic System (TS Dynamics)`**
 
 *For those who often find themselves too close to the sun, or find the sun coming in too close to them, despite their best efforts while also giving a bit of a push to compensate.*  
 ﻿  
@@ -3048,7 +3056,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 *“It was a golden thread given to Theseus by Ariadne to trace his path back out from the Minotaur's Labyrinth once he had slayed the beast. One wonders what else one could do with that thread.”*  
 **Effect:** Each character's first use of the Medic Bag deployed by the user counts as a free charge, including for the user themselves.
 
-# **Sanctioned Booster (SYNTEK)**
+# **`Sanctioned Booster (SYNTEK)`**
 
 **Low-Velocity Parabola Estimator \[Headgear\]\[Tier 2\]**  
 *“Typical ARD software does not work well with really low-velocity projectiles \- like stim-gun darts. However, this plugin seeks to counteract that for the moments you really need to give your teammate an extra gear.”*  
@@ -3070,7 +3078,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 *“A patch of a clock with the dual tube injectors for hands- along with a license for experimental, underclocked nanites that extend their effective lifetime in the bloodstream.*  
 **Effect:** Extend the effects of your \[Booster\] Nanite Kits by an additional turn.
 
-# **Mercy Rules (GC:STL)**
+# **`Mercy Rules (GC:STL)`**
 
 **Biometrics Alert System \[Headgear\]\[Tier 1\]**  
 *“Using the already pre-existing biometric nanites inside the bloodstream, with a quick set of parameters to help with triage, medics are able to get access to more information on who needs help sooner.”*  
@@ -3094,11 +3102,11 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 
 # Sharpshooter
 
-# **Through Darkest Night (TS Dynamics)**
+# **`Through Darkest Night (TS Dynamics)`**
 
 **NV-IR Package \[Headgear\] \[Tier 3\]**  
 *“Using a clip-on system, your ARDs can now inherently show thermal and night vision individually with a seamless transition.”*  
-**Effect:** You can now freely swap between Night Vision and Thermal in one package.
+**Effect:** You can now gain the effects of Night Vision and Thermal at the same time, without maluses.
 
 **Round Bandolier \[Vest\] \[Tier 1\]**  
 *“Stowing a few extra rounds on your chest never hurt, and this improved pouch and bandolier allows you to carry a fair few more.”*  
@@ -3116,7 +3124,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 *“A patch of a red eye peering through an optic is attached, alongside a license for RFID-tagging rounds.”*  
 **Effect:** Rounds that connect from any of your special ammo types apply a ping, and on the turn afterward, add another ping.
 
-# **Future Falconer (GC: AUS)**
+# **`Future Falconer (GC: AUS)`**
 
 ### **Counter-Fire Datalink \[Headgear\] \[Tier 2\]**
 
@@ -3143,7 +3151,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 *“A patch of a falcon with an optical gimbal for a head, includes a hardened downlink module for your SUAV and MUAV.”*  
 **Effect**: You retain connection with your SUAV even while **Severed, Pings** generated from your SUAVs are now **Marks**
 
-# **Float and Sting (MSMK)**
+# **`Float and Sting (MSMK)`**
 
 ### **Bumblebee-BUDDI Integration \[Headgear\]\[Tier 1\]**
 
@@ -3172,7 +3180,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 
 # Trapper
 
-# **Ice Cold Coder (MSMK)**
+# **`Ice Cold Coder (MSMK)`**
 
 ### **Improved Traceback Scrambler \[Headgear\]\[Tier 2\]**
 
@@ -3194,7 +3202,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 
 **Effect:** You no longer take the minimum \+1 HEAT gain from non-Cooldown Hacks. Winning opposed cyberwarfare tests as the defender now also reduces your HEAT by 1 each time.
 
-# **Set, Capture, Recover (GC: AUS)**
+# **`Set, Capture, Recover (GC: AUS)`**
 
 ### **Silent Whisperer Glasses \[Headgear\]\[Tier 2\]**
 
@@ -3216,7 +3224,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 
 **Effect:** You may utilize a set Gadget in the DSCS Launcher in a \[Melee\] attack; if the attack goes through, the set Gadget is triggered upon the defender. If the Gadget is \[Explosive\], this does mean a *point-blank explosion.*
 
-# **Ordnance Ignorance (GC: STL)**
+# **`Ordnance Ignorance (GC: STL)`**
 
 **Blast-Proof Goggle-Glasses \[Headgear\]\[Tier 1\]**  
 **Effect:** Gain a \+1 to \[Notice\] rolls against enemy \[Explosive\] Traps
@@ -3235,7 +3243,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 
 # Universal/All Class
 
-# **Sohei’s Dojo (Koi Precision)**
+# **`Sohei’s Dojo (Koi Precision)`**
 
 **Increased Lethality Gloves \[Gloves\] \[Tier 4\]**  
 *“Competition grade pistol shooting gloves that give the user added dexterity and support when manipulating off handed items.”*  
@@ -3247,7 +3255,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 
 **Lightweight Plates \[Vest\] \[Tier 1\]**  
 *“State of the art composite ballistic plates that retain level IV protection for a fraction of the weight.”*  
-**Effect:** Removes malus for sprinting and shooting. 
+**Effect:** Reduces movement maluses by 1\.
 
 **Wind Punch Speed loader \[Equipment\] \[Tier 3\]**  
 *“A 3 Gun competition shotgun belt with a specially modified shell holder for x4 ‘Wind Punch’ shells.”*  
@@ -3260,7 +3268,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 4-5: Free reload  
 6: Reload and gain another shooting action with a \-1 malus
 
-# **S.P.E.A.R. (NessTac)**
+# **`S.P.E.A.R. (NessTac)`**
 
 **Gàidheal Furniture Set  \[Gloves\]\[Tier 2\]**  
 *“Consisting of an ergonomic pistol grip and a lightweight buttstock the Gàidheal package has seen widespread adoption on assaulter-configured rifles including those in SOCOM’s inventory”*   
@@ -3278,7 +3286,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 *“Although a reduced velocity hurts the rifle’s efficacy at range the increased bullet mass is devastating closer in”*  
 **Effect:** All equipped Marksman Rifles gain \+1 to Close and Medium Range while taking a \-1 malus to Long Range and above
 
-# **Jazz Hands, Trance Guns**
+# **`Jazz Hands, Trance Guns (Z&M)`**
 
 **Threat Discriminator Visor Overlay \[Headgear\]\[Tier 2\]**  
 *“Advanced threat recognition and discrimination information overlaid on a slide-down half-height visor attached to the front of the tactical helmet. Also provides sunglasses-level UV protection.”*  
@@ -3299,9 +3307,9 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 **Cycle of Shooting \[Patch\]**  
 **Effect:** If using an SMG in both Primary and Secondary Weapon slots, whenever you would empty the magazine of one of your SMGs by \[Shooting\], you may then \[Shoot\] using the other SMG as a free action.
 
-# **Glossary**
+# **`Glossary`**
 
-## **Modifiers**
+## **`Modifiers`**
 
 | Modifier | Catchall term for something that affects the roll. EG: Bonus, Malus, Dice Bonus, Dice Malus |
 | :---- | :---- |
@@ -3310,7 +3318,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 | **Malus** | A \-\[x\] modifier to the roll EG: \-1 Malus will modify a 2d6k1 skill roll to 2d6k1-1 Abbreviated to M |
 | **Dice Malus** | A \-\[x\] dice modifier to the rollEG: \-1 Dice Malus will modify a 2d6k1 skill roll to 1d6Abbreviated to DM |
 
-## **Terms**
+## **`Terms`**
 
 | Game Master | The star of the show, equivalent to a Dungeon master.Abbreviated to GM. |
 | :---- | :---- |
@@ -3331,7 +3339,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 | **Multi Action Penalty (MAP)** | Occurs when a character initiates a test from both their bonus and standard actions in the same turn, whichever action is taken second incurs a \-1 malus to all rolls related to it. This malus applies and is only caused from tests the character chooses to make. It does not apply to tests forced by an external source (e.g. Suppression) or opposed checks made as the defender. |
 | **Combat Batch** | A group of characters in the initiative queue from the same faction or party. |
 
-## **Ranges**
+## **`Ranges`**
 
 | Close Range (C) | Anything within 8 hexes of a character. |
 | :---- | :---- |
@@ -3341,7 +3349,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 | ***Extreme*****, Extreme Long Range (EELR)** | Anything outside of the boundary of a map, or in other world hexes. |
 | **World Hex** | *Specific to **Grand Operations***A unit of measurement on the Operations Map equivalent to EELR. |
 
-## **Combat/Environmental Modifiers**
+## **`Combat/Environmental Modifiers`**
 
 | Cover | Applies a \+1 bonus to all ranged defensive tests. |
 | :---- | :---- |
@@ -3352,7 +3360,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 |  |  |
 |  |  |
 
-## **Gear Tags**
+## **`Gear Tags`**
 
 | Datalink | Requires a datalink connection to function. Can be jammed to certain degrees, which causes specific effects. |
 | :---- | :---- |
@@ -3399,7 +3407,7 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 | **Disguise** | Uses or assists in Disguise skill tests |
 | **Stealth** | Uses or assists in Stealth skill tests |
 
-## **Afflictions**
+## **`Afflictions`**
 
 | Pinged | Applies \+1 bonus to offensive shooting or throwing actions targeting this character. |
 | :---- | :---- |
@@ -3422,9 +3430,9 @@ Ammo is consumed as per normal rules. Suppression effects from HVAM Railgun stac
 
 ## 
 
-# **Assorted Lore Notes**
+# **`Assorted Lore Notes`**
 
-## **Corporation Analogs**
+## **`Corporation Analogs`**
 
 Lockheed Martin/Northrop Grumman/General Dynamics \-\> Lockhart Defense (LD)  
 SAAB AB \-\> Volo AB (VOLO)  
@@ -3435,7 +3443,7 @@ Samsung \-\> Gusung (GSNG)
 Mitsubishi/Sony \-\> Ishida Heavy Industries (IHI)  
 BAE \-\> Bristol Aerospace-Naval Engineering (BANE)
 
-## **Items and ‘Things’ analogs**
+## **`Items and ‘Things’ analogs`**
 
 Call of Duty/Medal of Honor \-\> Victoria Cross
 

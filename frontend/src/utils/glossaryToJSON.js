@@ -7,17 +7,17 @@ import { Marked } from "marked";
 /**
  * These sections are specifically omitted due to them being empty or google's export converts them poorly.
  * It is a rulebook 'reference' not the entire thing.
+ * NOTE: it will only omit the section, not the subsections below or inside of it.
  */
 const omittedSections = [
-  "",
+  " ",
   "![][image1]",
   "Character Creation",
   "Rotor Wing Vehicles",
   "Ground Vehicles",
   "Movement Rules",
   "Injuries",
-  "Glossary",
-  "Combat/Environmental Modifiers"
+  "Glossary"
 ];
 
 const marked = new Marked({ gfm: true });
@@ -25,14 +25,14 @@ const marked = new Marked({ gfm: true });
 const here = path.dirname(fileURLToPath(import.meta.url));
 const rulebookPath = path.resolve(
   here,
-  "../../../documents/CALAMARI_TTRPG_HANDBOOK.md",
+  "../../../documents/CALAMARI TTRPG HANDBOOK.md",
 );
 
 const raw = fs.readFileSync(rulebookPath, "utf-8");
 const { content } = matter(raw);
 
 // Specifically replaces ﻿ due to it creating rectangles in the UI. No good.
-const lines = content.replace(/\v/g, "<br>").replace(/﻿/g, "").split("\n");const lines = content.replace(/\v/g, "<br>").replace(/﻿/g, "").split("\n");
+const lines = content.replace(/\v/g, "<br>").replace(/[`\uFEFF]/g, "").split("\n");
 
 /**
  * Checks if a string would be a markdown header, denoted by the line starting with some amount of `#` without any leading spaces.
@@ -40,23 +40,27 @@ const lines = content.replace(/\v/g, "<br>").replace(/﻿/g, "").split("\n");con
  * @returns 2 value array containing if it's a header line and what depth it would be. [bool, num]
  */
 function startsWithPound(line) {
-  if (!line.includes("#")) {
-    return [false, 0];
-  }
-
-  let poundStart = false;
-  let depth = 0;
-
-  for (let i = 0; i < 3; i++) {
-    if (line[i] == "#") {
-      depth++;
-      poundStart = true;
-    } else {
-      break;
+  try {
+    if (!line.includes("#")) {
+      return [false, 0];
     }
-  }
 
-  return [poundStart, depth];
+    let poundStart = false;
+    let depth = 0;
+
+    for (let i = 0; i < 3; i++) {
+      if (line[i] == "#") {
+        depth++;
+        poundStart = true;
+      } else {
+        break;
+      }
+    }
+
+    return [poundStart, depth];
+  } catch (error) {
+    console.log(line);
+  }
 }
 
 /**
@@ -159,20 +163,40 @@ function exportToFile(data, name) {
   }
 }
 
+/** 
+ * Finds the index of a specific section. Dubbed 'Naive' because its literally an O(n) loop over the entire markdown file. There's probably a better way to implement this. 
+ * However for our use case, the time complexity does not matter as we're only ever running this to update a file before pushing it to main. This never gets run by end-users.
+ * @param content the entire .md file converted into an array of its lines. 
+ * @param startString the EXACT string of the section header. For example, a string of "# **Glossary**" will work while "# **glossary**" wont due to capitalization.
+ */
+function findSectionIndexNaive(content, startString) { 
+  for(let i = 0; i < content.length; i++){
+    if(content[i].includes(startString)){
+      return i;
+    } 
+  }
+
+  return null;
+}
+
 export function main(content) {
-  let counter = 3285;
+  let endString = "## ";
+  let startString = "# **Glossary**";
+  let counter = findSectionIndexNaive(content, startString);
   let sections = [];
   for (let i = counter; i < content.length; i++) {
-    //console.log(content[i]);
+    //console.log(content[i] === startString);
 
-    if (startsWithPound(content[i])[0]) {
+    if (startsWithPound(content[i])[0] && content[i] != endString) {
       let jsonSections = buildJSONSectionRecursive(content, i, sections);
 
       i = jsonSections[1] - 1;
+    } else {
+      break;
     }
   }
 
-  //console.log(sections);
+  console.log(findSectionIndexNaive(content, startString, counter))
 
   exportToFile(sections.map(jsonToHTML), "glossary.json");
 }
